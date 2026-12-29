@@ -1,0 +1,3756 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Natale e Capodanno in Italia · Bogdano Italiano</title>
+  <meta name="description" content="Рождество и Новый год в Италии. Украшай ёлку, узнавай традиции и практикуй итальянский. Три уровня от A1 до B2 и отдельная игра для детей.">
+  <meta name="author" content="Bogdan Shutkin">
+  <link rel="canonical" href="https://bogdanshutkin.github.io/natale-in-italia/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon.png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Bogdano Italiano">
+  <meta property="og:title" content="Natale e Capodanno in Italia · Bogdano Italiano">
+  <meta property="og:description" content="Рождество и Новый год в Италии. Украшай ёлку, узнавай традиции и практикуй итальянский. Три уровня от A1 до B2 и отдельная игра для детей.">
+  <meta property="og:url" content="https://bogdanshutkin.github.io/natale-in-italia/">
+  <meta property="og:image" content="https://bogdanshutkin.github.io/natale-in-italia/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Natale e Capodanno in Italia · Итальянский A1–B2">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Natale e Capodanno in Italia · Bogdano Italiano">
+  <meta name="twitter:description" content="Рождество и Новый год в Италии. Украшай ёлку, узнавай традиции и практикуй итальянский. Три уровня от A1 до B2 и отдельная игра для детей.">
+  <meta name="twitter:image" content="https://bogdanshutkin.github.io/natale-in-italia/preview.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600;1,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fffdf9;
+      --ink: #17120f;
+      --muted: #6e6760;
+      --pink: #cf1f66;
+      --red: #c62845;
+      --green: #267b4d;
+      --pine: #1b4332;
+      --yellow: #ffd82e;
+      --gold: #c68b2c;
+      --grinch: #5b9310;
+      --line: rgba(23, 18, 15, 0.11);
+      --glass: rgba(255, 255, 255, 0.80);
+      --shadow-sm: 0 6px 16px rgba(23, 18, 15, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+      --shadow-md: 0 14px 34px rgba(23, 18, 15, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      --shadow-lg: 0 20px 44px rgba(23, 18, 15, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background:
+        radial-gradient(circle at 10% 10%, rgba(207, 31, 102, 0.085), transparent 30%),
+        radial-gradient(circle at 90% 14%, rgba(255, 216, 46, 0.18), transparent 32%),
+        radial-gradient(circle at 14% 90%, rgba(46, 139, 87, 0.11), transparent 34%),
+        var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    body.kids-mode {
+      --pink: #5b9310;
+      background:
+        radial-gradient(circle at 10% 10%, rgba(91, 147, 16, 0.14), transparent 32%),
+        radial-gradient(circle at 90% 14%, rgba(255, 216, 46, 0.22), transparent 34%),
+        radial-gradient(circle at 15% 90%, rgba(207, 31, 102, 0.08), transparent 34%),
+        #fcfef8;
+    }
+
+    .app {
+      width: min(1060px, 100%);
+      min-height: 100dvh;
+      margin: 0 auto;
+      padding: 14px clamp(14px, 3vw, 32px) 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Distinct Brand Header Bar */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1.5px solid rgba(23, 18, 15, 0.09);
+    }
+    .brand-btn {
+      background: none;
+      border: 0;
+      padding: 0;
+      text-align: left;
+      cursor: pointer;
+      color: inherit;
+    }
+    .brand-title {
+      font: 700 clamp(22px, 2.5vw, 27px)/1 Georgia, serif;
+      letter-spacing: -0.035em;
+      margin: 0;
+      color: var(--ink);
+    }
+    .brand-topic {
+      font-size: clamp(14px, 1.7vw, 17px);
+      font-weight: 600;
+      font-style: italic;
+      color: var(--pink);
+      margin-top: 3px;
+    }
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .dots { display: flex; gap: 6px; }
+    .dots i { width: 13px; height: 13px; border-radius: 50%; display: block; box-shadow: 0 2px 5px rgba(0,0,0,0.08); }
+    .dots i:nth-child(1) { background: #2f8f47; }
+    .dots i:nth-child(2) { background: #ffffff; border: 1px solid #dcd6cc; }
+    .dots i:nth-child(3) { background: #d8232a; }
+
+    .back-pill {
+      border: 1.5px solid var(--line);
+      background: var(--glass);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 7px 15px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: transform 0.14s ease, background 0.15s ease;
+    }
+    .back-pill:hover { background: #fff; transform: translateY(-1px); }
+
+    /* HOME SCREEN — Fits cleanly on 1 desktop screen, clear visual hierarchy */
+    .home-wrap {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+    }
+    .home-hero {
+      display: grid;
+      gap: 10px;
+    }
+    .home-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: clamp(28px, 3.8vw, 42px);
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+      color: var(--pink);
+      margin: 0;
+    }
+    .home-lead {
+      margin: 0;
+      max-width: 860px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-weight: 400;
+      font-size: clamp(16.5px, 1.85vw, 20px);
+      line-height: 1.52;
+      color: var(--ink);
+    }
+    .home-lead em {
+      font-style: italic;
+      color: inherit;
+    }
+
+    .level-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .level-card {
+      background: var(--glass);
+      border: 1.5px solid var(--line);
+      border-radius: 22px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow-md);
+      backdrop-filter: blur(16px) saturate(140%);
+      -webkit-backdrop-filter: blur(16px) saturate(140%);
+      cursor: pointer;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .level-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(207, 31, 102, 0.35);
+    }
+    .level-card.a1-card { background: linear-gradient(145deg, rgba(255,255,255,0.94), rgba(236, 250, 242, 0.9)); }
+    .level-card.a2-card { background: linear-gradient(145deg, rgba(255,255,255,0.94), rgba(255, 241, 246, 0.9)); }
+    .level-card.b1-card { background: linear-gradient(145deg, rgba(255,255,255,0.94), rgba(238, 245, 255, 0.9)); }
+    .level-card.kids-card { background: linear-gradient(145deg, rgba(255,255,255,0.94), rgba(244, 252, 232, 0.94)); }
+    .level-card.kids-card:hover { border-color: rgba(91, 147, 16, 0.5); }
+
+    .lvl-badge {
+      display: inline-block;
+      width: max-content;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.02em;
+      color: #fff;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    }
+    .lvl-badge.a1 { background: #267b4d; }
+    .lvl-badge.a2 { background: #cf1f66; }
+    .lvl-badge.b1 { background: #223c60; }
+    .lvl-badge.kids { background: #5b9310; }
+
+    .lvl-name {
+      font-family: Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(18px, 1.9vw, 21px);
+      line-height: 1.25;
+      margin: 2px 0 0;
+      color: var(--ink);
+    }
+    .lvl-desc {
+      margin: 0;
+      font-weight: 400;
+      font-size: 14.5px;
+      color: #524b44;
+      line-height: 1.55;
+    }
+
+    /* Navigation Tabs */
+    .tabs {
+      display: flex;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.68);
+      border: 1.5px solid var(--line);
+      border-radius: 22px;
+      padding: 6px;
+      box-shadow: var(--shadow-sm);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      flex: 1 0 auto;
+      border: 0;
+      border-radius: 16px;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 14.5px;
+      padding: 11px 16px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+    .tab-btn:hover:not(.active) { color: var(--ink); background: rgba(23, 18, 15, 0.04); }
+    .tab-btn.active {
+      background: var(--ink);
+      color: #fff;
+      box-shadow: 0 8px 18px rgba(23, 18, 15, 0.18);
+    }
+    body.kids-mode .tab-btn.active { background: var(--grinch); }
+
+    /* Main Voluminous Surface */
+    .surface {
+      background: var(--glass);
+      border: 1.5px solid var(--line);
+      border-radius: 26px;
+      padding: clamp(20px, 3vw, 32px);
+      box-shadow: var(--shadow-md);
+      backdrop-filter: blur(16px) saturate(140%);
+      -webkit-backdrop-filter: blur(16px) saturate(140%);
+    }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .sec-title {
+      font: 700 clamp(22px, 2.6vw, 28px)/1.18 Georgia, serif;
+      letter-spacing: -0.025em;
+      margin: 0;
+      color: var(--ink);
+    }
+    .sec-sub {
+      margin: 5px 0 0;
+      font-size: 15.5px;
+      color: var(--muted);
+    }
+
+    /* Buttons */
+    .btn {
+      border: 1.5px solid rgba(23, 18, 15, 0.14);
+      border-radius: 16px;
+      padding: 12px 20px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      background: #fff;
+      color: var(--ink);
+      box-shadow: 0 6px 14px rgba(23, 18, 15, 0.06);
+      min-height: 46px;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.15s ease;
+    }
+    .btn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(23, 18, 15, 0.1); }
+    .btn:disabled { opacity: 0.42; cursor: default; transform: none; box-shadow: none; }
+    .btn.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .btn.pink { background: var(--pink); color: #fff; border-color: var(--pink); }
+    .btn.gold { background: linear-gradient(135deg, #ffe259, #ffd026); color: var(--ink); border-color: #e0b81b; }
+
+    /* Sub-pills */
+    .sub-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .sub-pill {
+      border: 1.5px solid var(--line); background: #fff; color: var(--ink);
+      border-radius: 999px; padding: 9px 16px; font-size: 14px; font-weight: 700;
+      cursor: pointer; box-shadow: 0 4px 10px rgba(23, 18, 15, 0.04); transition: all 0.15s ease;
+    }
+    .sub-pill:hover:not(.active) { transform: translateY(-1px); background: #fffbf2; }
+    .sub-pill.active {
+      background: var(--pink); color: #fff; border-color: var(--pink);
+      box-shadow: 0 8px 18px rgba(207, 31, 102, 0.24);
+    }
+    body.kids-mode .sub-pill.active { box-shadow: 0 8px 18px rgba(91, 147, 16, 0.24); }
+
+    /* 1. TREE LAYOUT */
+    .tree-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: 22px;
+      align-items: start;
+    }
+    .tree-stage {
+      background: linear-gradient(180deg, #f8f2e7 0%, #ede3d3 100%);
+      border-radius: 22px;
+      border: 1.5px solid rgba(198, 139, 44, 0.28);
+      padding: 10px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .tree-stage.kids-bg { background: #172554; border-color: #1e293b; }
+    .tree-stage svg {
+      width: 100%;
+      max-width: 390px;
+      max-height: 58vh;
+      height: auto;
+      display: block;
+      border-radius: 14px;
+    }
+    .tree-orn {
+      transition: opacity 0.25s ease, transform 0.34s cubic-bezier(0.34, 1.56, 0.64, 1);
+      transform-box: fill-box; transform-origin: center; cursor: pointer;
+    }
+    .tree-orn.off { opacity: 0; transform: scale(0.28); pointer-events: none; }
+    .tree-orn.on { opacity: 1; transform: scale(1); }
+    .prank-orn {
+      transition: opacity 0.24s ease, transform 0.24s ease, filter 0.2s ease;
+      transform-box: fill-box; transform-origin: center; cursor: pointer;
+    }
+    .prank-orn:hover { transform: scale(1.1); filter: drop-shadow(0 0 8px rgba(250, 204, 21, 0.85)); }
+    .prank-orn.removed { opacity: 0; transform: scale(0.2); pointer-events: none; }
+
+    .orn-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin-bottom: 14px; }
+    .orn-btn {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 11px 14px; border-radius: 15px; border: 1.5px solid var(--line);
+      background: #fff; font-weight: 500; font-size: 14.5px; color: var(--ink);
+      text-align: left; cursor: pointer; min-height: 46px;
+      box-shadow: 0 4px 10px rgba(23, 18, 15, 0.04); transition: all 0.15s ease;
+    }
+    .orn-btn:hover:not(.locked) { transform: translateY(-1px); background: #fffbf0; }
+    .orn-btn.locked { opacity: 0.52; background: #f3f1ec; cursor: not-allowed; }
+    .orn-btn.active { background: linear-gradient(135deg, #ebf9f0, #dcf4e5); border-color: var(--green); color: var(--pine); }
+    .orn-dot {
+      width: 22px; height: 22px; border-radius: 50%;
+      border: 1.5px solid rgba(23, 18, 15, 0.18);
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 12px; font-weight: 800; flex-shrink: 0;
+    }
+    .orn-btn.active .orn-dot { background: var(--green); border-color: var(--green); color: #fff; }
+
+    .info-panel {
+      background: linear-gradient(135deg, #fffdf6, #fff6df);
+      border: 1.5px solid rgba(198, 139, 44, 0.3);
+      border-radius: 18px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .lock-banner {
+      background: #fff4d6;
+      border: 1.5px solid rgba(212, 160, 23, 0.45);
+      border-radius: 14px;
+      padding: 10px 14px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #7c4a03;
+      margin-bottom: 12px;
+    }
+
+    /* 2. TRADIZIONI */
+    .story-heading { font: 800 clamp(22px, 2.6vw, 28px)/1.2 Georgia, serif; color: var(--pine); margin: 0 0 14px; }
+    .story-body { font-size: 17px; line-height: 1.72; color: #29231e; }
+    .story-body p { margin: 0 0 14px; }
+    .vocab-term {
+      border-bottom: 2px dashed var(--pink); color: var(--pink);
+      font-weight: 700; cursor: pointer; padding: 0 3px; border-radius: 4px;
+    }
+    .vocab-term:hover { background: rgba(207, 31, 102, 0.1); }
+
+    .speak-callout {
+      margin-top: 20px; padding: 16px 20px; border-radius: 18px;
+      background: linear-gradient(135deg, #eef9f2, #e2f4e9);
+      border: 1.5px solid rgba(38, 123, 77, 0.25);
+    }
+    .callout-label {
+      font-size: 11.5px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--green); display: block; margin-bottom: 4px;
+    }
+
+    .vf-row {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 14px 18px; border-radius: 18px;
+      background: #fff; border: 1.5px solid var(--line); box-shadow: 0 4px 12px rgba(23, 18, 15, 0.04);
+    }
+    .vf-btn {
+      border: 1.5px solid rgba(23, 18, 15, 0.15); background: #fff;
+      border-radius: 12px; padding: 9px 18px; font-weight: 700; font-size: 14px; cursor: pointer;
+    }
+    .vf-btn.ok { background: var(--green); color: #fff; border-color: var(--green); }
+    .vf-btn.wrong { background: #fdecec; border-color: var(--red); color: var(--red); animation: shake 0.28s ease; }
+
+    /* 3. DOLCI & FESTE */
+    .sweet-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .sweet-card {
+      border-radius: 24px; padding: 22px; border: 1.5px solid var(--line);
+      box-shadow: var(--shadow-md); display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+    }
+    .sweet-card.panettone { background: linear-gradient(155deg, #ffffff 0%, #fff2f5 100%); border-top: 5px solid var(--pink); }
+    .sweet-card.pandoro { background: linear-gradient(155deg, #ffffff 0%, #fff9e5 100%); border-top: 5px solid var(--gold); }
+    .sweet-story { margin: 0; font-size: 15.5px; line-height: 1.62; color: #36302a; }
+    .profile-reveal {
+      margin-top: 18px; border-radius: 22px; padding: 22px 24px;
+      background: linear-gradient(135deg, #fff9d8 0%, #ffefad 100%);
+      border: 2px solid rgba(212, 160, 23, 0.45); box-shadow: var(--shadow-md); display: grid; gap: 12px;
+    }
+
+    .divider-head { margin-top: 28px; padding-top: 26px; border-top: 1.5px dashed rgba(23, 18, 15, 0.14); }
+    .match-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .match-col { display: flex; flex-direction: column; gap: 9px; }
+    .match-item {
+      width: 100%; text-align: left; padding: 13px 16px; border-radius: 16px;
+      border: 1.5px solid var(--line); background: #fff;
+      font-size: 15px; font-weight: 600; color: var(--ink); cursor: pointer; min-height: 52px;
+      box-shadow: 0 4px 10px rgba(23, 18, 15, 0.04); transition: all 0.15s ease;
+    }
+    .match-item.left { background: linear-gradient(135deg, #fffdf7, #fff7e0); font-weight: 700; }
+    .match-item.selected { background: #ffe999 !important; border-color: #d4a017 !important; transform: translateY(-1px); }
+    .match-item.matched { background: #e8f7ee !important; border-color: var(--green) !important; color: var(--pine) !important; opacity: 0.8; cursor: default; box-shadow: none; }
+    .match-item.wrong { background: #fdecec !important; border-color: var(--red) !important; animation: shake 0.28s ease; }
+
+    /* 4. QUIZ & 5. TRIBUNALE */
+    .progress-track { width: 100%; height: 9px; border-radius: 999px; background: rgba(23, 18, 15, 0.09); overflow: hidden; margin-bottom: 18px; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, var(--pink), var(--gold)); width: 0%; transition: width 0.35s ease; border-radius: 999px; }
+    body.kids-mode .progress-fill { background: linear-gradient(90deg, var(--grinch), #ffd82e); }
+
+    .hero-question {
+      background: linear-gradient(135deg, #fff8d4 0%, #ffefa3 100%);
+      border: 2px solid rgba(222, 185, 25, 0.42);
+      border-radius: 24px; padding: clamp(22px, 3vw, 32px); box-shadow: var(--shadow-md); margin-bottom: 18px;
+    }
+    .hero-question.tribunale-q {
+      background: linear-gradient(135deg, #fff1f5 0%, #ffe3ec 100%);
+      border-color: rgba(207, 31, 102, 0.28);
+    }
+    body.kids-mode .hero-question.tribunale-q {
+      background: linear-gradient(135deg, #f3fce4 0%, #e4f7c5 100%);
+      border-color: rgba(91, 147, 16, 0.35);
+    }
+    .q-kicker { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); display: block; margin-bottom: 8px; }
+    .q-text { font: 600 clamp(20px, 2.5vw, 26px)/1.32 Georgia, serif; margin: 0; color: var(--ink); }
+
+    .quiz-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .quiz-opt {
+      text-align: left; padding: 16px 20px; border-radius: 18px; border: 1.5px solid var(--line);
+      background: #fff; font-size: 15.5px; font-weight: 500; color: var(--ink); cursor: pointer; min-height: 58px;
+      box-shadow: var(--shadow-sm); transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+    .quiz-opt:hover:not(:disabled) { transform: translateY(-2px); background: #fffdf5; box-shadow: var(--shadow-md); }
+    .quiz-opt.ok { background: #e8f7ee; border-color: var(--green); color: var(--pine); }
+    .quiz-opt.no { background: #fdecec; border-color: var(--red); color: #991b1b; animation: shake 0.28s ease; }
+
+    .dilemma-opts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .dil-opt {
+      padding: 18px; border-radius: 18px; border: 1.5px solid var(--line); background: #fff;
+      font-size: 15px; font-weight: 500; text-align: left; cursor: pointer; min-height: 76px;
+      box-shadow: var(--shadow-sm); transition: all 0.15s ease;
+    }
+    .dil-opt:hover:not(.picked) { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .dil-opt.picked { background: var(--pink); color: #fff; border-color: var(--pink); box-shadow: 0 10px 22px rgba(207, 31, 102, 0.28); }
+    body.kids-mode .dil-opt.picked { box-shadow: 0 10px 22px rgba(91, 147, 16, 0.28); }
+
+    /* 6. CARTE & 2027 */
+    .res-banner {
+      background: linear-gradient(135deg, #1b4332 0%, #2a5f48 100%);
+      color: #fffdf8; border-radius: 22px; padding: 20px 24px; box-shadow: var(--shadow-md);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 20px;
+    }
+    .cards-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .conv-card {
+      background: linear-gradient(145deg, #fffdf6 0%, #fff4cf 100%);
+      border: 1.5px solid rgba(222, 185, 25, 0.4); border-radius: 20px; padding: 18px; min-height: 156px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+      cursor: pointer; box-shadow: var(--shadow-sm); transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .conv-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .conv-card.open { background: linear-gradient(145deg, #eef7ff 0%, #dceeff 100%); border-color: rgba(65, 165, 234, 0.4); }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 60; background: rgba(23, 18, 15, 0.48);
+      backdrop-filter: blur(4px); display: flex; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal-card {
+      background: #fffdf9; border: 1.5px solid rgba(198, 139, 44, 0.35);
+      border-radius: 24px; padding: 24px; max-width: 480px; width: 100%; box-shadow: var(--shadow-lg);
+    }
+    .grinch-modal-card { background: #f4fce8; border: 2.5px solid #17120f; text-align: center; }
+
+    /* Centered Footer */
+    .footer {
+      margin-top: auto; padding-top: 10px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center;
+    }
+    .footer-title { color: var(--muted); font-size: 13px; font-weight: 600; }
+    .social-row { display: flex; gap: 14px; justify-content: center; }
+    .social {
+      width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      color: #fff; text-decoration: none; box-shadow: 0 8px 18px rgba(23, 18, 15, 0.16); transition: transform 0.16s ease;
+    }
+    .social:hover { transform: translateY(-3px) scale(1.05); }
+    .social svg { width: 24px; height: 24px; display: block; }
+    .social.tg { background: #2AABEE; }
+    .social.tg svg { width: 21px; height: 21px; transform: translateX(-1px); }
+    .social.ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+    .social.th { background: #111111; }
+
+    .grinch-word {
+      display: inline-block;
+      background: #fee2e2;
+      color: #b91c1c;
+      border-bottom: 2px wavy #dc2626;
+      padding: 0 6px;
+      border-radius: 6px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .grinch-word:hover { background: #fecaca; transform: translateY(-1px); }
+    .grinch-word.fixed {
+      background: #dcfce7;
+      color: #166534;
+      border-bottom: 2px solid #22c55e;
+      cursor: default;
+      transform: none;
+    }
+    .victory-banner {
+      background: linear-gradient(135deg, #4d7c0f 0%, #65a30d 100%);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 20px 24px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .tag {
+      display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 11px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.88); border: 1px solid var(--line); color: #46403a;
+    }
+    .hidden { display: none !important; }
+    @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+
+    @media (max-width: 860px) {
+      .level-grid, .sweet-grid, .cards-grid, .dilemma-opts { grid-template-columns: 1fr; }
+      .tree-layout { grid-template-columns: 1fr; gap: 14px; }
+      .tree-stage { position: sticky; top: 8px; z-index: 15; box-shadow: 0 10px 24px rgba(23, 18, 15, 0.14); }
+      .tree-stage svg { max-height: 36vh; }
+    }
+    @media (max-width: 600px) {
+      .quiz-opts { grid-template-columns: 1fr; } .match-grid {grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap:6px} .match-item {padding:10px 6px;font-size:14px;overflow-wrap:anywhere;hyphens:auto;border-radius:12px} .match-col{min-width:0} .match-col:first-child{position:sticky;top:8px;align-self:start}
+      .tab-btn { font-size: 13.5px; padding: 9px 12px; }
+      .surface { padding: 18px; border-radius: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Vocabulary Modal -->
+  <div id="vocab-modal" class="modal-backdrop hidden" onclick="closeVocabModal()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px;">
+        <h3 id="vm-word" style="font:800 24px/1.2 Georgia,serif; margin:0; color:var(--pink);"></h3>
+        <button class="back-pill" onclick="closeVocabModal()" aria-label="Chiudi">&times;</button>
+      </div>
+      <p id="vm-def" style="margin:12px 0 14px; font-size:16px; color:#332d27;"></p>
+      <div style="background:#f5f0e7; border-radius:14px; padding:12px 14px;">
+        <div style="font-size:11px; font-weight:800; text-transform:uppercase; color:var(--green);">Esempio</div>
+        <p id="vm-ex" style="margin:4px 0 0; font-style:italic; font-size:15px;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Grinch Modal (Kids) with Angry Grinch SVG Face -->
+  <div id="grinch-modal" class="modal-backdrop hidden" onclick="closeGrinchModal()">
+    <div class="modal-card grinch-modal-card" onclick="event.stopPropagation()">
+      <div id="gm-shout" style="font-size:30px; font-weight:900; color:#b91c1c; letter-spacing:0.03em;">NOOO!!</div>
+      <svg viewBox="0 0 220 185" width="150" height="126" style="display:block; margin:4px auto;" aria-hidden="true">
+        <path d="M62 56 Q110 4 168 48 L156 70 Q110 48 68 70 Z" fill="#dc2626" stroke="#17120f" stroke-width="4.5"/>
+        <circle cx="172" cy="48" r="12" fill="#ffffff" stroke="#17120f" stroke-width="4"/>
+        <rect x="58" y="54" width="104" height="20" rx="10" fill="#ffffff" stroke="#17120f" stroke-width="4"/>
+        <path d="M62 74 C42 102 42 142 66 160 C86 175 134 175 154 160 C178 142 178 102 158 74 Z" fill="#84cc16" stroke="#17120f" stroke-width="4.5"/>
+        <path d="M48 118 L34 112 L44 128 M172 118 L186 112 L176 128" fill="#84cc16" stroke="#17120f" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M70 92 L106 108 M150 92 L114 108" stroke="#17120f" stroke-width="6.5" stroke-linecap="round"/>
+        <ellipse cx="88" cy="112" rx="12" ry="9" fill="#fde047" stroke="#17120f" stroke-width="3.5"/>
+        <ellipse cx="132" cy="112" rx="12" ry="9" fill="#fde047" stroke="#17120f" stroke-width="3.5"/>
+        <circle cx="90" cy="112" r="4" fill="#dc2626"/>
+        <circle cx="130" cy="112" r="4" fill="#dc2626"/>
+        <ellipse cx="110" cy="126" rx="6.5" ry="4.5" fill="#3f6212" stroke="#17120f" stroke-width="2.8"/>
+        <path d="M76 142 Q110 162 144 142 Q110 150 76 142 Z" fill="#17120f"/>
+        <path d="M82 144 Q110 156 138 144" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="6 4"/>
+      </svg>
+      <p id="gm-text" style="font-size:17px; font-weight:700; color:#17120f; margin:8px 0 18px;"></p>
+      <button class="btn pink" style="width:100%;" onclick="closeGrinchModal()">Continua</button>
+    </div>
+  </div>
+
+  <main class="app">
+    <!-- Separated Brand Header -->
+    <header class="header">
+      <button class="brand-btn" onclick="goHome()" title="К выбору уровня">
+        <h1 class="brand-title">Bogdano Italiano</h1>
+        <div class="brand-topic hidden" id="header-subtitle"></div>
+      </button>
+      <div class="header-right">
+        <button id="back-home-btn" class="back-pill hidden" onclick="goHome()">Уровни</button>
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <!-- HOME VIEW (Fits 1 desktop screen, no bold inside cards, eye-catching lead) -->
+    <section id="home-view" class="home-wrap">
+      <div class="home-hero">
+        <h2 class="home-title">Рождество и Новый год в Италии</h2>
+        <p class="home-lead">
+          Внутри вас ждут интерактивная ёлка, истории о традициях и праздниках,<br>
+          тест «Panettone или Pandoro», рождественский квиз, карточки с вопросами<br>
+          и <em>немноооого</em> грамматики.
+        </p>
+      </div>
+
+      <div class="level-grid">
+        <button class="level-card a1-card" onclick="startLevel('a1')">
+          <span class="lvl-badge a1">Уровень A1</span>
+          <h3 class="lvl-name">Для тех, кто уже знаком с основами</h3>
+          <p class="lvl-desc">
+            Понятная базовая лексика и лёгкие истории о главных итальянских праздниках, ёлке, сладостях и подарках. В заданиях используются времена Presente, Passato Prossimo и Futuro Semplice.
+          </p>
+        </button>
+
+        <button class="level-card a2-card" onclick="startLevel('a2b1')">
+          <span class="lvl-badge a2">Уровень A2–B1</span>
+          <h3 class="lvl-name">Традиции, советы и дилеммы</h3>
+          <p class="lvl-desc">
+            Вспомним праздники из детства, дадим советы друзьям и обсудим, можно ли передаривать подарки. Помимо базовых времён, здесь используются Imperfetto, Imperativo и Condizionale.
+          </p>
+        </button>
+
+        <button class="level-card b1-card" onclick="startLevel('b1b2')">
+          <span class="lvl-badge b1">Уровень B1–B2</span>
+          <h3 class="lvl-name">Идиомы, нюансы и гипотезы</h3>
+          <p class="lvl-desc">
+            Разберём идиомы, обсудим праздничные привычки и представим, как изменились бы праздники, если бы всё зависело от нас. Основной акцент сделан на Congiuntivo и Periodo Ipotetico.
+          </p>
+        </button>
+
+        <button class="level-card kids-card" onclick="startLevel('kids')">
+          <span class="lvl-badge kids">Для детей · A1–A2</span>
+          <h3 class="lvl-name">Операция «Останови Гринча!»</h3>
+          <p class="lvl-desc">
+            Весёлая версия для детей и подростков: убираем с ёлки всё, что подбросил Гринч, растапливаем его ледяное сердце в квизе и берём у него интервью. Используются времена Presente, Passato Prossimo и Futuro Semplice.
+          </p>
+        </button>
+      </div>
+    </section>
+
+    <!-- LESSON VIEW (6 TABS) -->
+    <section id="lesson-view" class="hidden" style="display:grid; gap:16px;">
+      <nav class="tabs" id="lesson-tabs" aria-label="Sezioni">
+        <button class="tab-btn active" data-tab="tree" onclick="openTab('tree')">L'albero</button>
+        <button class="tab-btn" data-tab="tradizioni" onclick="openTab('tradizioni')">Le tradizioni</button>
+        <button class="tab-btn" data-tab="dolci" onclick="openTab('dolci')">Dolci e feste</button>
+        <button class="tab-btn" data-tab="quiz" onclick="openTab('quiz')">Il quiz</button>
+        <button class="tab-btn" data-tab="tribunale" onclick="openTab('tribunale')">Il tribunale</button>
+        <button class="tab-btn" data-tab="carte" onclick="openTab('carte')">Parliamo del 2027</button>
+      </nav>
+
+      <div id="tab-content"></div>
+    </section>
+
+    <!-- Centered Footer -->
+    <footer class="footer">
+      <div class="footer-title">Seguimi sui social</div>
+      <div class="social-row">
+        <a class="social tg" href="https://t.me/bogdano_italiano" target="_blank" rel="noopener" aria-label="Telegram @bogdano_italiano">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.9 15.7 9.5 21c.6 0 .9-.3 1.2-.6l2.9-2.8 6 4.4c1.1.6 1.9.3 2.2-1l4-18.5c.4-1.5-.5-2.1-1.6-1.7L1.3 9.6C-.2 10.2-.2 11 .9 11.3l5.8 1.8L20.3 4.6c.6-.4 1.2-.2.7.2z"/></svg>
+        </a>
+        <a class="social ig" href="https://instagram.com/bogdano_italiano" target="_blank" rel="noopener" aria-label="Instagram @bogdano_italiano">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a class="social th" href="https://threads.net/@shutkin_bogdan" target="_blank" rel="noopener" aria-label="Threads @shutkin_bogdan">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.3 11.1c-.2-3.1-1.9-4.8-4.9-4.8-2 0-3.6.9-4.5 2.5l1.9 1.3c.6-1 1.4-1.5 2.6-1.5 1.6 0 2.5.8 2.7 2.5-1-.2-2-.2-3-.1-2.8.2-4.6 1.6-4.5 3.8.1 2.1 1.9 3.5 4.4 3.4 3.2-.2 5-2 5.3-4.8 1.2.7 1.9 1.7 1.9 3 0 2.5-2.5 4.3-6.5 4.4-4.8.1-7.8-2.9-7.9-7.7C4.7 8 7.7 4.9 12 4.8c3.1 0 5.5 1.4 6.8 4l2.1-1.1C19.1 4.2 16 2.4 12 2.4 6.3 2.5 2.3 6.6 2.4 12.9c.1 6 4.1 10.2 10.3 10 5.3-.1 8.9-2.7 8.9-6.5 0-2.5-1.6-4.4-4.3-5.3zm-5.5 4.8c-1.1.1-1.9-.4-1.9-1.2 0-.8.9-1.3 2.3-1.4.9-.1 1.8 0 2.7.2-.3 1.4-1.3 2.3-3.1 2.4z"/></svg>
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // =========================================================================
+    // VOCABULARY
+    // =========================================================================
+    const VOCAB = {"fixk1a":{"w":"calda","d":"горячая","ex":"La cioccolata è calda."},"fixk1b":{"w":"Natale","d":"Рождество","ex":"È Natale!"},"fixk1c":{"w":"calciatori","d":"футболисты","ex":"I calciatori giocano a calcio."},"fixk2a":{"w":"pesce","d":"рыба","ex":"Mi piace il pesce."},"fixk2b":{"w":"regali","d":"подарки","ex":"Ho due regali."},"fixk2c":{"w":"avanzi","d":"остатки еды","ex":"Oggi mangiamo gli avanzi."},"fixk3a":{"w":"rosso","d":"красный","ex":"Il mio cappello è rosso."},"fixk3b":{"w":"lenticchie","d":"чечевица","ex":"Mangio le lenticchie."},"fixk3c":{"w":"fuochi d'artificio","d":"фейерверки","ex":"Guardo i fuochi."},"fixk4a":{"w":"canditi","d":"цукаты","ex":"Mi piacciono i canditi."},"fixk4b":{"w":"lo zucchero a velo","d":"сахарная пудра","ex":"Lo zucchero a velo è bianco."},"fixk5a":{"w":"una scopa","d":"метла","ex":"La Befana ha una scopa."},"fixk5b":{"w":"calza","d":"чулок","ex":"La calza è piena!"},"fixk5c":{"w":"cioccolatini","d":"шоколадные конфеты","ex":"Ho tre cioccolatini."},"kid0":{"w":"il presepe","d":"рождественский вертеп","ex":"Nel presepe c’è una pecora."},"kid1":{"w":"la Vigilia","d":"канун Рождества","ex":"Il 24 dicembre è la Vigilia."},"kid2":{"w":"la tombola","d":"итальянское лото","ex":"Oggi giochiamo a tombola."},"kid3":{"w":"le bucce di mandarino","d":"мандариновые корки","ex":"Ho due bucce di mandarino."},"kid4":{"w":"le monete","d":"монеты","ex":"Ho tre monete."},"kid5":{"w":"l’uvetta","d":"изюм","ex":"Mi piace l’uvetta."},"kid6":{"w":"il carbone dolce","d":"сладкий уголь, конфета","ex":"Il carbone dolce è nero."},
+  "immacolata": {
+    "w": "L'8 dicembre (Immacolata)",
+    "d": "In Italia l’8 dicembre è un giorno festivo. Le scuole e molti uffici restano chiusi.",
+    "ex": "«L'8 dicembre decoriamo sempre l'albero insieme.»"
+  },
+  "mercatini": {
+    "w": "I mercatini di Natale",
+    "d": "Piccole casette di legno in piazza dove compriamo regali, dolci e cioccolata calda.",
+    "ex": "«Ai mercatini abbiamo comprato una pallina rossa.»"
+  },
+  "presepe": {
+    "w": "Il presepe",
+    "d": "La piccola scena della nascita di Gesù con la grotta, gli animali e tante statuette.",
+    "ex": "«A Napoli nel presepe trovi anche statuette di cantanti e calciatori.»"
+  },
+  "vigilia": {
+    "w": "La Vigilia",
+    "d": "Il 24 dicembre, il giorno prima di Natale. La sera molte famiglie mangiano pesce.",
+    "ex": "«La sera della Vigilia cuciniamo la pasta con le vongole.»"
+  },
+  "avanzi": {
+    "w": "Gli avanzi",
+    "d": "Il cibo buono che resta dopo una grande festa e che mangiamo il giorno dopo.",
+    "ex": "«Il 26 dicembre mangiamo gli avanzi di Natale.»"
+  },
+  "canditi": {
+    "w": "I canditi",
+    "d": "Piccoli pezzi dolci di arancia con zucchero, dentro il panettone.",
+    "ex": "«Nel panettone ci sono uvetta e canditi.»"
+  },
+  "zucchero_velo": {
+    "w": "Lo zucchero a velo",
+    "d": "Zucchero bianco e fine come la neve, sopra il pandoro.",
+    "ex": "«Mettiamo lo zucchero a velo nel sacchetto del pandoro.»"
+  },
+  "torrone": {
+    "w": "Il torrone",
+    "d": "Un dolce di Natale con miele e tante mandorle o nocciole.",
+    "ex": "«A Natale mangiamo spesso un pezzo di torrone.»"
+  },
+  "biancheria": {
+    "w": "La biancheria intima rossa",
+    "d": "Slip o altri capi intimi di colore rosso. Secondo la tradizione, indossarli la notte di San Silvestro porta fortuna, anche in amore.",
+    "ex": "«A dicembre tutti i negozi espongono biancheria intima rossa.»"
+  },
+  "vestito_rosso": {
+    "w": "Un vestito o accessorio rosso",
+    "d": "A Capodanno molte persone indossano un maglione rosso, una sciarpa o dei calzini rossi per avere fortuna.",
+    "ex": "«La sera del 31 dicembre metterò i miei calzini rossi portafortuna!»"
+  },
+  "lenticchie": {
+    "w": "Le lenticchie",
+    "d": "Piccoli legumi rotondi che sembrano monete: li mangiamo a Capodanno per avere fortuna.",
+    "ex": "«A mezzanotte mangeremo le lenticchie calde.»"
+  },
+  "brindisi": {
+    "w": "Il brindisi",
+    "d": "Alzare i bicchieri di spumante (o succo frizzante) e dire «Cin cin! Buon anno!».",
+    "ex": "«A mezzanotte faremo un brindisi sul balcone.»"
+  },
+  "tombola": {
+    "w": "La tombola",
+    "d": "Un gioco tradizionale italiano simile al bingo con numeri da 1 a 90: spesso si coprono i numeri con fagioli o bucce di mandarino.",
+    "ex": "«Dopo il pranzo di Natale giochiamo sempre a Tombola.»"
+  },
+  "smorfia": {
+    "w": "La Smorfia napoletana",
+    "d": "La tradizione di Napoli che associa ogni numero della tombola (da 1 a 90) a un simbolo, un sogno o un personaggio divertente.",
+    "ex": "«Nella Smorfia il 90 è la paura e il 47 è il morto che parla!»"
+  },
+  "ammazzacaffe": {
+    "w": "L'ammazzacaffè",
+    "d": "Un piccolo bicchiere di liquore (amaro, grappa o limoncello) bevuto dopo il caffè per digerire.",
+    "ex": "«Dopo cinque portate ci vuole proprio un ammazzacaffè.»"
+  },
+  "calza": {
+    "w": "La calza della Befana",
+    "d": "Un grande calzino che i bambini appendono la sera del 5 gennaio per trovare dolci.",
+    "ex": "«La mattina del 6 gennaio la calza è piena di cioccolatini.»"
+  },
+  "carbone": {
+    "w": "Il carbone dolce",
+    "d": "Un dolce croccante di zucchero nero che sembra carbone vero: la Befana lo porta per scherzo.",
+    "ex": "«Ho trovato tanti dolci e un pezzetto di carbone dolce.»"
+  },
+  "luminarie": {
+    "w": "Le luminarie",
+    "d": "Le installazioni luminose appese lungo le strade e nelle piazze durante il periodo natalizio (celeberrime quelle di Salerno).",
+    "ex": "«Se visitassi Salerno a dicembre, resteresti incantato dalle Luci d'Artista.»"
+  },
+  "ponte": {
+    "w": "Il ponte dell'8 dicembre",
+    "d": "Se la festa è vicina al fine settimana, si può prendere un giorno libero e fare una vacanza più lunga.",
+    "ex": "«Se avessi ferie, farei il ponte dell'8 dicembre in montagna.»"
+  },
+  "saldi": {
+    "w": "I saldi invernali",
+    "d": "Il periodo ufficiale di sconti nei negozi in tutta Italia, che inizia quasi sempre nei primi giorni di gennaio, intorno all'Epifania.",
+    "ex": "«Molti aspettano i saldi invernali del 5 gennaio per comprare un cappotto nuovo.»"
+  },
+  "cena_magro": {
+    "w": "La cena di magro",
+    "d": "Un pasto tradizionale senza carne, composto soprattutto da piatti di pesce, frutti di mare e verdure.",
+    "ex": "«La sera della Vigilia molte famiglie rispettano la tradizione della cena di magro.»"
+  },
+  "smaltire": {
+    "w": "Smaltire le abbuffate",
+    "d": "Digerire e recuperare leggerezza dopo i grandi pranzi delle feste, per esempio facendo una lunga passeggiata.",
+    "ex": "«Il 26 dicembre usciamo a camminare per smaltire le abbuffate.»"
+  },
+  "lievitazione": {
+    "w": "La lievitazione naturale",
+    "d": "Il processo lento con cui l'impasto cresce grazie al lievito madre, rendendo il panettone soffice e profumato.",
+    "ex": "«Un buon Panettone richiede oltre trenta ore di lievitazione naturale.»"
+  },
+  "scaramanzia": {
+    "w": "La scaramanzia",
+    "d": "L'insieme di piccoli gesti e superstizioni simpatiche che si fanno per attirare la buona sorte.",
+    "ex": "«Non sono superstizioso, ma per scaramanzia mangio sempre le lenticchie.»"
+  },
+  "buon_auspicio": {
+    "w": "Essere di buon auspicio",
+    "d": "Essere un segno positivo che promette fortuna e serenità per il futuro.",
+    "ex": "«Indossare qualcosa di rosso il 31 dicembre è considerato di buon auspicio.»"
+  },
+  "disfare": {
+    "w": "Disfare l'albero",
+    "d": "Togliere gli addobbi e smontare l'albero di Natale dopo il 6 gennaio.",
+    "ex": "«Se potessi, non disfarei l'albero fino a febbraio.»"
+  },
+  "pastori": {
+    "w": "I pastori",
+    "d": "Persone che si prendono cura delle pecore.",
+    "ex": "«Nel presepe ci sono due pastori.»"
+  },
+  "statuette": {
+    "w": "Le statuette",
+    "d": "Piccole figure che rappresentano persone o animali.",
+    "ex": "«Ho comprato due statuette per il presepe.»"
+  },
+  "uvetta": {
+    "w": "L’uvetta",
+    "d": "Piccoli acini di uva secca.",
+    "ex": "«Il panettone contiene uvetta.»"
+  },
+  "muschio": {
+    "w": "Il muschio",
+    "d": "Piccola pianta verde che cresce sui sassi e sugli alberi.",
+    "ex": "«Metto il muschio nel presepe.»"
+  },
+  "caldarroste": {
+    "w": "Le caldarroste",
+    "d": "Castagne cotte sul fuoco.",
+    "ex": "«Al mercatino compriamo le caldarroste.»"
+  },
+  "monete": {
+    "w": "Le monete",
+    "d": "Soldi di metallo.",
+    "ex": "«Ho due monete da un euro.»"
+  }
+};
+const LEVELS = {
+  "a1": {
+    "id": "a1",
+    "subtitle": "Livello A1 • Natale e Capodanno",
+    "treeIntro": "Clicca un addobbo per metterlo sull'albero (clicca di nuovo per toglierlo).",
+    "treeItems": [
+      {
+        "id": "stella",
+        "name": "La stella",
+        "note": "Mettiamo la stella in cima all'albero.",
+        "ex": "«Mio fratello ha messo la stella d'oro.»",
+        "q": "Chi mette la stella sull'albero a casa tua?"
+      },
+      {
+        "id": "lucine",
+        "name": "Le lucine",
+        "note": "Accendiamo le lucine la sera.",
+        "ex": "«Ogni sera accendiamo le lucine in salotto.»",
+        "q": "Preferisci le lucine bianche o colorate?"
+      },
+      {
+        "id": "palline",
+        "name": "Le palline",
+        "note": "Appendiamo le palline rosse, oro e blu.",
+        "ex": "«Ieri abbiamo appeso venti palline.»",
+        "q": "Quali colori usi per il tuo albero?"
+      },
+      {
+        "id": "ghirlanda",
+        "name": "La ghirlanda",
+        "note": "Mettiamo la ghirlanda dorata sui rami.",
+        "ex": "«Quest'anno compreremo una ghirlanda nuova.»",
+        "q": "Ti piace un albero pieno o semplice?"
+      },
+      {
+        "id": "fiocchi",
+        "name": "I fiocchi",
+        "note": "Mettiamo i fiocchi rossi sull'albero.",
+        "ex": "«Questi fiocchi rossi sono molto belli.»",
+        "q": "Hai già decorato la casa quest'anno?"
+      },
+      {
+        "id": "campanella",
+        "name": "La campanella",
+        "note": "Un piccolo addobbo d'oro.",
+        "ex": "«Abbiamo comprato una campanella al mercatino.»",
+        "q": "Ascolti musica di Natale a casa?"
+      },
+      {
+        "id": "regali",
+        "name": "I regali",
+        "note": "Mettiamo i regali sotto l'albero.",
+        "ex": "«Domani mattina apriremo tutti i regali!»",
+        "q": "Ti piace fare regali agli amici?"
+      },
+      {
+        "id": "presepe",
+        "name": "Il presepe",
+        "note": "Molte famiglie preparano il presepe vicino all'albero.",
+        "ex": "«L'8 dicembre facciamo l'albero e il presepe.»",
+        "q": "Hai mai visto un presepe?"
+      }
+    ],
+    "stories": [
+      {
+        "pill": "1. 8 dicembre",
+        "title": "L'8 dicembre: iniziano le feste",
+        "paragraphs": [
+          "In Italia le feste di Natale iniziano l'<span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('immacolata')\">8 dicembre</span>. Questo giorno è festa in tutto il Paese. Le scuole e molti negozi restano chiusi. Le strade hanno tante luci belle e nelle piazze aprono i <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('mercatini')\">mercatini di Natale</span>.",
+          "L'8 dicembre molte famiglie preparano l'albero di Natale insieme. Mettono le palline, le lucine e la stella d'oro. Vicino all'albero molte famiglie preparano anche il <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('presepe')\">presepe</span>, una piccola scena con casette, animali e <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('pastori')\">pastori</span>.",
+          "A Napoli c'è una strada molto famosa: Via San Gregorio Armeno. Qui gli artisti fanno <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('statuette')\">statuette</span> divertenti per il presepe. Mettono anche calciatori e cantanti famosi! Se andrai a Napoli a dicembre, vedrai questa strada speciale."
+        ],
+        "q": "Quando prepari l'albero di Natale nel tuo Paese?"
+      },
+      {
+        "pill": "2. Natale",
+        "title": "Il 24, il 25 e il 26 dicembre",
+        "paragraphs": [
+          "Il 24 dicembre è la <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('vigilia')\">Vigilia</span> di Natale. La sera del 24 molte famiglie italiane non mangiano carne. Cucinano una grande cena di pesce: pasta con le vongole, pesce al forno e insalata.",
+          "Il 25 dicembre è il giorno di Natale. Tutta la famiglia mangia insieme un grande pranzo. I nonni, i genitori e i bambini aprono i regali sotto l'albero e parlano fino a sera.",
+          "Il 26 dicembre è <strong>Santo Stefano</strong>. È ancora un giorno di festa in Italia. Le famiglie non cucinano un nuovo pranzo grande: mangiano gli <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('avanzi')\">avanzi</span> di Natale e fanno una passeggiata con gli amici."
+        ],
+        "q": "Preferisci una cena la sera o un grande pranzo di giorno?"
+      },
+      {
+        "pill": "3. Capodanno",
+        "title": "Il 31 dicembre in Italia",
+        "paragraphs": [
+          "Il 31 dicembre è San Silvestro. La sera molte persone cenano con gli amici o con la famiglia. A mezzanotte inizia il nuovo anno. Il 1° gennaio è Capodanno.",
+          "A cena molte persone mangiano le <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('lenticchie')\">lenticchie</span> calde. Le lenticchie sono piccole e rotonde come <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('monete')\">monete</span>: portano fortuna e soldi nel nuovo anno! Inoltre, la notte del 31 dicembre molti italiani mettono la <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('biancheria')\">biancheria intima rossa</span> (mutande rosse) per avere fortuna in amore.",
+          "A mezzanotte tutti aprono lo spumante e fanno un <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('brindisi')\">brindisi</span>. Guardano i fuochi d'artificio dal balcone o in piazza e dicono: «Buon anno!»"
+        ],
+        "q": "Cosa hai fatto l'anno scorso il 31 dicembre? Cosa farai quest'anno?"
+      },
+      {
+        "pill": "4. I Dolci",
+        "title": "Panettone, Pandoro e Torrone",
+        "paragraphs": [
+          "A dicembre in Italia ci sono due dolci famosi: il <strong>Panettone</strong> e il <strong>Pandoro</strong>. Ogni famiglia compra almeno uno di questi due dolci. Spesso gli amici chiedono: «Tu preferisci il panettone o il pandoro?»",
+          "Il <strong>Panettone</strong> viene da Milano. È alto e morbido. Dentro ha <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('uvetta')\">uvetta</span> e piccoli pezzi dolci di arancia: i <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('canditi')\">canditi</span>. Il <strong>Pandoro</strong> viene da Verona e ha la forma di una stella. Dentro ha burro e vaniglia, senza frutta. Sopra mettiamo lo <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('zucchero_velo')\">zucchero a velo</span> bianco.",
+          "In Italia molte persone mangiano anche il <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('torrone')\">torrone</span>, un dolce con miele e mandorle."
+        ],
+        "q": "Hai già mangiato il panettone o il pandoro? Quale ti piace di più?"
+      },
+      {
+        "pill": "5. La Befana",
+        "title": "Il 6 gennaio: la Befana",
+        "paragraphs": [
+          "In Italia le feste finiscono il 6 gennaio. Questo giorno è l'Epifania e arriva la <strong>Befana</strong>.",
+          "La Befana è una vecchietta simpatica. Di notte vola sui tetti con la sua scopa e porta un grande sacco. La sera del 5 gennaio i bambini appendono una <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('calza')\">calza</span> vicino alla finestra.",
+          "La mattina del 6 gennaio i bambini trovano caramelle, cioccolatini e mandarini nella calza. Chi non è stato bravo trova il <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('carbone')\">carbone dolce</span>, uno zucchero nero. Dal 7 gennaio le famiglie tolgono l'albero di Natale."
+        ],
+        "q": "Conoscevi già la Befana? Quando toglierai l'albero quest'anno?"
+      }
+    ],
+    "vf": [
+      {
+        "s": "In Italia molte famiglie preparano l'albero l'8 dicembre.",
+        "ans": true,
+        "note": "Vero! L'8 dicembre è festa in tutta Italia."
+      },
+      {
+        "s": "A Napoli nel presepe ci sono anche statuette di cantanti e calciatori.",
+        "ans": true,
+        "note": "Vero! In Via San Gregorio Armeno."
+      },
+      {
+        "s": "La sera del 24 dicembre molte famiglie mangiano solo carne.",
+        "ans": false,
+        "note": "Falso: la sera del 24 molte famiglie cucinano pesce."
+      },
+      {
+        "s": "Il 26 dicembre in Italia è un giorno di lavoro normale.",
+        "ans": false,
+        "note": "Falso: il 26 dicembre è Santo Stefano ed è festa."
+      },
+      {
+        "s": "Dentro il pandoro ci sono uvetta e canditi.",
+        "ans": false,
+        "note": "Falso: uvetta e canditi sono nel panettone."
+      },
+      {
+        "s": "A Capodanno le lenticchie portano fortuna e soldi.",
+        "ans": true,
+        "note": "Vero! Sembrano piccole monete."
+      },
+      {
+        "s": "La Befana arriva il 6 gennaio su una scopa.",
+        "ans": true,
+        "note": "Vero! Porta dolci o carbone dolce."
+      }
+    ],
+    "matches": [
+      {
+        "id": "c1",
+        "left": "8 dicembre",
+        "right": "Le famiglie preparano l'albero e il presepe"
+      },
+      {
+        "id": "c2",
+        "left": "24 dicembre (Vigilia)",
+        "right": "Cena di pesce prima di Natale"
+      },
+      {
+        "id": "c3",
+        "left": "25 dicembre (Natale)",
+        "right": "Grande pranzo in famiglia e regali"
+      },
+      {
+        "id": "c4",
+        "left": "26 dicembre (S. Stefano)",
+        "right": "Giorno di festa, passeggiate e avanzi"
+      },
+      {
+        "id": "c5",
+        "left": "31 dicembre (San Silvestro)",
+        "right": "Lenticchie, biancheria intima rossa e brindisi"
+      },
+      {
+        "id": "c6",
+        "left": "6 gennaio (Befana)",
+        "right": "Dolci e carbone dolce nella calza"
+      }
+    ],
+    "sweets": {
+      "panettoneStory": "Il panettone viene da Milano. È un dolce alto, morbido e pieno di cose buone dentro: uvetta dolce e piccoli pezzi di arancia. Ogni fetta ha un gusto ricco e un profumo caldo. È il dolce perfetto per una serata tranquilla con gli amici e un buon caffè.",
+      "pandoroStory": "Il pandoro viene da Verona e ha la forma di una stella dorata. Dentro non ha frutta, ma solo burro e vaniglia. Prima di mangiarlo fai una cosa divertente: metti lo zucchero a velo nel sacchetto, agiti forte e il dolce diventa bianco come la neve!",
+      "profiles": {
+        "Panettone": {
+          "badge": "Mondo ricco dentro",
+          "title": "Sei #TeamPanettone: hai un mondo interiore ricco!",
+          "text": "Proprio come il panettone ha tanti ingredienti buoni dentro, anche tu sei una persona profonda e interessante. Ami le conversazioni vere, le tradizioni e i piccoli dettagli. Con gli amici sei sincero/a, generoso/a e pieno/a di belle sorprese.",
+          "traits": [
+            "Profondo/a",
+            "Curioso/a",
+            "Generoso/a",
+            "Ama le tradizioni"
+          ],
+          "prompt": "Con cosa mangerai il panettone quest'anno: con il caffè, il tè o lo spumante?"
+        },
+        "Pandoro": {
+          "badge": "Energia solare",
+          "title": "Sei #TeamPandoro: porti luce e allegria!",
+          "text": "Proprio come il pandoro è dorato, morbido e divertente da agitare nel sacchetto con lo zucchero, anche tu porti subito buonumore! Ami le cose semplici ma belle, le risate in compagnia e l'atmosfera calda delle feste.",
+          "traits": [
+            "Solare",
+            "Allegro/a",
+            "Spontaneo/a",
+            "Mette tutti a proprio agio"
+          ],
+          "prompt": "Mangerai il pandoro semplice con zucchero a velo o con la crema al cioccolato?"
+        }
+      }
+    },
+    "quiz": [
+      {
+        "cat": "Albero",
+        "q": "Cosa mettiamo in cima all'albero di Natale?",
+        "opts": [
+          "La calza",
+          "La stella",
+          "Il torrone",
+          "Le lenticchie"
+        ],
+        "ans": 1,
+        "fact": "La stella d'oro va in cima all'albero."
+      },
+      {
+        "cat": "Calendario",
+        "q": "In quale giorno le famiglie italiane fanno di solito l'albero?",
+        "opts": [
+          "Il 1° dicembre",
+          "L'8 dicembre",
+          "Il 20 dicembre",
+          "Il 31 dicembre"
+        ],
+        "ans": 1,
+        "fact": "L'8 dicembre è festa in tutta Italia."
+      },
+      {
+        "cat": "Dolci",
+        "q": "Quale dolce ha la forma di una stella e lo zucchero a velo?",
+        "opts": [
+          "Il panettone",
+          "Il pandoro",
+          "Il Tiramisù",
+          "Il torrone"
+        ],
+        "ans": 1,
+        "fact": "Il pandoro viene da Verona."
+      },
+      {
+        "cat": "Tradizioni",
+        "q": "Cosa mangiano molte famiglie la sera del 24 dicembre?",
+        "opts": [
+          "Solo carne",
+          "Pesce",
+          "Solo pizza",
+          "Solo pasta al pomodoro"
+        ],
+        "ans": 1,
+        "fact": "La sera della Vigilia molte famiglie cucinano pesce."
+      },
+      {
+        "cat": "Completa la frase · passato prossimo",
+        "q": "Completa: «Ieri noi ______ l'albero di Natale in salotto.»",
+        "opts": [
+          "facciamo",
+          "abbiamo fatto",
+          "faremo",
+          "faccio"
+        ],
+        "ans": 1,
+        "fact": "«Ieri» è passato → «abbiamo fatto»."
+      },
+      {
+        "cat": "Capodanno",
+        "q": "Perché il 31 dicembre gli italiani mangiano le lenticchie?",
+        "opts": [
+          "Portano la neve",
+          "Sembrano monete e portano fortuna",
+          "Sono dolci",
+          "Crescono solo a dicembre"
+        ],
+        "ans": 1,
+        "fact": "Le lenticchie portano fortuna e soldi."
+      },
+      {
+        "cat": "Completa la frase · futuro semplice",
+        "q": "«Quest’anno, a mezzanotte, noi ______ lo spumante!»",
+        "opts": [
+          "beviamo",
+          "abbiamo bevuto",
+          "berremo",
+          "bevo"
+        ],
+        "ans": 2,
+        "fact": "Per il futuro usiamo «berremo»."
+      },
+      {
+        "cat": "Dolci",
+        "q": "Cosa c'è dentro il panettone di Milano?",
+        "opts": [
+          "Cioccolato e fragole",
+          "Uvetta e canditi",
+          "Solo zucchero a velo",
+          "Miele e banane"
+        ],
+        "ans": 1,
+        "fact": "Uvetta e canditi sono dentro il panettone."
+      },
+      {
+        "cat": "Completa la frase · presente",
+        "q": "Completa: «Ogni anno il 25 dicembre la mia famiglia ______ un grande pranzo.»",
+        "opts": [
+          "prepara",
+          "ha preparato",
+          "preparerà",
+          "preparano"
+        ],
+        "ans": 0,
+        "fact": "«Ogni anno» → «prepara»."
+      },
+      {
+        "cat": "Epifania",
+        "q": "Chi arriva il 6 gennaio volando sulla scopa?",
+        "opts": [
+          "Babbo Natale",
+          "La Befana",
+          "Santo Stefano",
+          "Un angelo"
+        ],
+        "ans": 1,
+        "fact": "La Befana porta dolci o carbone dolce."
+      }
+    ],
+    "tribunale": {
+      "title": "Il Tribunale del Natale",
+      "sub": "Sei domande un po' provocatorie sulle feste: scegli la tua risposta e spiega perché.",
+      "dilemmas": [
+        {
+          "q": "Preferisci un Capodanno in pigiama sul divano o una festa fino alle 5 del mattino?",
+          "opts": [
+            "Pigiama, divano e film!",
+            "Festa con musica fino a tardi!",
+            "Cena tranquilla con 3 amici."
+          ],
+          "follow": "L'anno scorso come hai passato il 31 dicembre?"
+        },
+        {
+          "q": "Un amico ti regala un maglione davvero brutto. Cosa fai?",
+          "opts": [
+            "Dico grazie e sorrido!",
+            "Dico la verità con gentilezza.",
+            "Lo tengo nell'armadio per sempre."
+          ],
+          "follow": "Qual è il regalo più strano che hai ricevuto?"
+        },
+        {
+          "q": "Quando compri di solito i regali di Natale?",
+          "opts": [
+            "Già a novembre, con calma.",
+            "A metà dicembre.",
+            "Sempre il 24 dicembre di corsa!"
+          ],
+          "follow": "Hai già comprato tutti i regali quest'anno?"
+        },
+        {
+          "q": "Puoi regalare a un'altra persona un regalo che non ti piace?",
+          "opts": [
+            "Sì, perché no!",
+            "No, mai nella vita!",
+            "Solo se nessuno lo scopre..."
+          ],
+          "follow": "Hai mai cambiato un regalo in negozio?"
+        },
+        {
+          "q": "Durante le feste preferisci cucinare tu o andare al ristorante?",
+          "opts": [
+            "Cucino io con piacere!",
+            "Ristorante: zero piatti da lavare!",
+            "Cuciniamo tutti insieme a casa."
+          ],
+          "follow": "Quale piatto preparerai o mangerai quest'anno?"
+        },
+        {
+          "q": "Ti piace togliere l'albero subito a gennaio o lo tieni fino a febbraio?",
+          "opts": [
+            "Lo tolgo subito il 7 gennaio.",
+            "Lo tengo fino a fine gennaio!",
+            "Non faccio mai l'albero."
+          ],
+          "follow": "Quando toglierai l'albero quest'anno?"
+        }
+      ]
+    },
+    "carte": {
+      "title": "Carte Conversazione & 2027",
+      "sub": "Pesca un proposito per il nuovo anno e apri una delle 9 carte per parlare.",
+      "resolutions": [
+        "«Nel 2027 imparerò tante nuove parole in italiano!»",
+        "«Quest'anno comprerò i regali di Natale prima del 24 dicembre!»",
+        "«Nel 2027 farò un bel viaggio in Italia!»",
+        "«Quest'anno mangerò almeno una fetta di Pandoro e una di Panettone!»",
+        "«Nel 2027 dormirò di più e guarderò meno il telefono la sera!»"
+      ],
+      "cards": [
+        {
+          "q": "Come decori di solito la tua casa per le feste?",
+          "hint": "Di solito metto le lucine, le palline, la stella..."
+        },
+        {
+          "q": "Cosa hai fatto l'anno scorso la notte del 31 dicembre?",
+          "hint": "L'anno scorso sono andato/a..., ho mangiato..."
+        },
+        {
+          "q": "Dove andrai e cosa farai durante le vacanze quest'anno?",
+          "hint": "Quest'anno andrò..., riposerò..., vedrò gli amici..."
+        },
+        {
+          "q": "Che cosa mangiate di solito a Capodanno nella tua famiglia?",
+          "hint": "Di solito prepariamo..., mangiamo..., beviamo..."
+        },
+        {
+          "q": "Che regalo hai ricevuto l'anno scorso? Ti è piaciuto?",
+          "hint": "Ho ricevuto... Mi è piaciuto perché..."
+        },
+        {
+          "q": "Quale tradizione italiana vuoi seguire quest’anno?",
+          "hint": "Voglio preparare il presepe / mangiare le lenticchie..."
+        },
+        {
+          "q": "Preferisci festeggiare a casa in famiglia o fuori con gli amici?",
+          "hint": "Preferisco restare a casa / uscire perché..."
+        },
+        {
+          "q": "Hai già comprato i regali di quest'anno o li comprerai più tardi?",
+          "hint": "Ho già comprato... / Comprerò i regali tra poco."
+        },
+        {
+          "q": "Quale cosa nuova imparerai o farai nel 2027?",
+          "hint": "Nel 2027 imparerò..., viaggerò..., farò più sport..."
+        }
+      ]
+    }
+  },
+  "a2b1": {
+    "id": "a2b1",
+    "subtitle": "Livello A2–B1 • Natale e Capodanno",
+    "treeIntro": "Clicca ogni decorazione per metterla o toglierla dall'albero.",
+    "treeItems": [
+      {
+        "id": "stella",
+        "name": "Il puntale (la stella)",
+        "note": "Si mette in cima all'albero — e quasi sempre resta leggermente storto!",
+        "ex": "«Passami il puntale, lo mettiamo in cima per finire!»",
+        "q": "Quando decori casa sei perfezionista o preferisci un po' di caos creativo?"
+      },
+      {
+        "id": "lucine",
+        "name": "Le lucine calde",
+        "note": "Rendono subito accogliente la stanza, anche se ogni anno sono annodate.",
+        "ex": "«Accendi le lucine, così la casa cambia subito atmosfera!»",
+        "q": "Preferiresti le lucine bianche calde o quelle colorate?"
+      },
+      {
+        "id": "palline",
+        "name": "Le palline di vetro",
+        "note": "Eleganti e brillanti, ma molto fragili.",
+        "ex": "«Da bambino rompevo sempre almeno una pallina ogni dicembre!»",
+        "q": "Rompi per sbaglio la pallina preferita di un amico: lo confessi subito?"
+      },
+      {
+        "id": "ghirlanda",
+        "name": "La ghirlanda",
+        "note": "Un nastro morbido e brillante che gira intorno ai rami.",
+        "ex": "«Mettila intorno ai rami più grandi, sta benissimo!»",
+        "q": "Preferisci un albero ricco di addobbi o uno stile essenziale?"
+      },
+      {
+        "id": "fiocchi",
+        "name": "I fiocchi di velluto",
+        "note": "Nastri rossi o dorati che danno un tocco classico ed elegante.",
+        "ex": "«Vorrei aggiungere qualche fiocco rosso quest'anno.»",
+        "q": "Quali colori sceglieresti per il tuo albero ideale?"
+      },
+      {
+        "id": "vischio",
+        "name": "Il vischio",
+        "note": "La tradizione dice di baciarsi sotto il vischio per avere fortuna.",
+        "ex": "«A Capodanno ci si bacia sotto il vischio.»",
+        "q": "Il vischio: tradizione romantica o momento imbarazzante?"
+      },
+      {
+        "id": "regali",
+        "name": "I pacchetti",
+        "note": "Scatole impacchettate che aspettano di essere scartate.",
+        "ex": "«Non dimenticarli a casa quando esci per la cena!»",
+        "q": "Compri i regali a novembre o nel panico del 24 dicembre?"
+      },
+      {
+        "id": "presepe",
+        "name": "Il presepe",
+        "note": "Nelle case italiane sta spesso accanto all'albero.",
+        "ex": "«Mio nonno costruiva sempre un presepe enorme in salotto.»",
+        "q": "Quale personaggio famoso metteresti in un presepe ironico?"
+      }
+    ],
+    "stories": [
+      {
+        "pill": "1. 8 dicembre",
+        "title": "L'8 dicembre: l'Italia si accende",
+        "paragraphs": [
+          "In Italia il periodo natalizio comincia ufficialmente l'<span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('immacolata')\">8 dicembre</span>, giorno dell'Immacolata. È una festa nazionale: le scuole e molti uffici restano chiusi, le città accendono le luci lungo i corsi principali e nelle piazze aprono i <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('mercatini')\">mercatini di Natale</span>, dove si sentono profumi di <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('caldarroste')\">caldarroste</span>, cannella e vin brulé.",
+          "Un tempo in Italia quasi tutte le case avevano solo il <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('presepe')\">presepe</span>, mentre l'albero era molto meno diffuso. I nonni costruivano la grotta con il <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('muschio')\">muschio</span> e la carta dipinta. Oggi invece la maggior parte delle famiglie prepara sia l'albero che il presepe, mescolando tradizione e stile moderno.",
+          "A Napoli esiste una strada celebre in tutto il mondo, Via San Gregorio Armeno, piena di botteghe di artigiani aperte tutto l'anno. Qui il presepe diventa anche ironico: accanto ai <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('pastori')\">pastori</span> classici trovi <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('statuette')\">statuette</span> di calciatori, cantanti famosi e politici dell'ultimo anno. Se passi da Napoli a dicembre, vacci assolutamente!"
+        ],
+        "q": "Da bambino/a chi decorava la casa nella tua famiglia? Ti piaceva aiutare?"
+      },
+      {
+        "pill": "2. Natale",
+        "title": "La Vigilia di pesce, il pranzo infinito e Santo Stefano",
+        "paragraphs": [
+          "La sera del 24 dicembre è la <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('vigilia')\">Vigilia</span>. Soprattutto al Centro e al Sud Italia, la tradizione dice di non mangiare carne: le famiglie preparano una grande cena a base di pesce con tanti antipasti, spaghetti alle vongole, pesce al forno e verdure fritte. Dopo cena molti aspettano la mezzanotte chiacchierando o andando alla Messa di Natale.",
+          "Il 25 dicembre è invece il giorno del lunghissimo pranzo in famiglia: ci si siede a tavola verso le 13:00 e spesso ci si alza alle 19:00, dopo antipasti, primi, secondi, contorni, frutta secca e dolci! Tra una portata e l'altra si aprono i regali e si raccontano storie di tutto l'anno.",
+          "Per fortuna il 26 dicembre è <strong>Santo Stefano</strong>: è ancora un giorno festivo, perfetto per recuperare le energie, fare una bella passeggiata all'aria aperta, incontrare gli amici e finire gli <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('avanzi')\">avanzi</span> del giorno prima senza dover cucinare."
+        ],
+        "q": "Preferiresti una cena elegante la sera o un pranzo lunghissimo di giorno?"
+      },
+      {
+        "pill": "3. Capodanno",
+        "title": "Biancheria rossa, lenticchie e brindisi",
+        "paragraphs": [
+          "La notte del 31 dicembre (San Silvestro) anche gli italiani più razionali diventano un po' superstiziosi! Una delle tradizioni più conosciute e divertenti riguarda la <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('biancheria')\">biancheria intima rossa</span>: per attirare la fortuna in amore nel nuovo anno, si indossano mutande rosse — secondo la regola devono essere nuove, e ancora meglio ricevute in regalo!",
+          "A tavola poi non mancano mai le <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('lenticchie')\">lenticchie</span> calde servite con il cotechino, perché la loro forma rotonda ricorda piccole <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('monete')\">monete</span> e porta soldi e lavoro. Un tempo, in alcune città del Sud, si buttavano vecchi oggetti dalla finestra per salutare l'anno vecchio — per fortuna oggi questa usanza non si fa quasi più.",
+          "A mezzanotte si stappa lo spumante, si fa un <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('brindisi')\">brindisi</span> guardandosi negli occhi e si guardano i fuochi d'artificio dal balcone o in piazza. Il consiglio per il 31 dicembre? Copriti bene, mangia almeno un cucchiaio di lenticchie e divertiti!",
+          "Il 31 dicembre è San Silvestro. Il 1° gennaio è Capodanno."
+        ],
+        "q": "Conoscevi già la tradizione della biancheria rossa? Quale gesto portafortuna fate nel tuo Paese?"
+      },
+      {
+        "pill": "4. Tombola & Dolci",
+        "title": "La tombola in famiglia e l'ammazzacaffè",
+        "paragraphs": [
+          "Dopo cinque portate, il caffè, il pandoro e un pezzetto di <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('torrone')\">torrone</span> alle mandorle, nessuna famiglia italiana si alza subito da tavola! È il momento di tirare fuori la <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('tombola')\">Tombola</span>, una versione casalinga e festosa del bingo con numeri da 1 a 90.",
+          "Si gioca per pochi centesimi — ma tutti diventano subito molto competitivi! Invece delle fiches di plastica, in tante case si coprono i numeri sulle cartelle con fagioli secchi oppure con piccole bucce di mandarino, che profumano tutta la stanza.",
+          "Nel frattempo gira sul tavolo l'<span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('ammazzacaffe')\">ammazzacaffè</span>: un bicchierino di amaro, grappa o limoncello bevuto subito dopo il caffè per aiutare la digestione e chiudere ufficialmente il pranzo delle feste."
+        ],
+        "q": "Ti piacciono i giochi da tavolo in famiglia durante le feste o preferisci chiacchierare?"
+      },
+      {
+        "pill": "5. La Befana",
+        "title": "La Befana: l'ultima magia prima della routine",
+        "paragraphs": [
+          "In Italia le feste invernali non finiscono il 1° gennaio, ma durano fino al 6 gennaio con l'Epifania e l'arrivo della <strong>Befana</strong>! È una vecchietta simpatica con il naso lungo, uno scialle sulle spalle e un grande sacco, che vola di notte sui tetti a cavallo di una scopa.",
+          "La sera del 5 gennaio i bambini — e spesso anche gli adulti per scherzo — appendono una <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('calza')\">calza</span> vicino alla finestra o al camino. La mattina del 6 gennaio chi si è comportato bene trova cioccolatini, caramelle, mandarini e noci; chi ha fatto qualche capriccio riceve il <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('carbone')\">carbone dolce</span>!",
+          "Poi vale il famoso proverbio: <em>«L'Epifania tutte le feste porta via»</em>. Dal 7 gennaio si smonta l'albero, si rimettono via le lucine e si torna finalmente alla routine quotidiana."
+        ],
+        "q": "Quest'anno nella tua calza la Befana metterebbe solo dolci o anche un po' di carbone?"
+      }
+    ],
+    "vf": [
+      {
+        "s": "Un tempo in Italia quasi tutte le case avevano solo il presepe.",
+        "ans": true,
+        "note": "Vero! Oggi invece la maggior parte delle famiglie fa entrambi."
+      },
+      {
+        "s": "La sera della Vigilia (24 dicembre) al Centro-Sud si mangia soprattutto carne.",
+        "ans": false,
+        "note": "Falso: per tradizione si prepara una grande cena di pesce."
+      },
+      {
+        "s": "Secondo la tradizione, la biancheria intima rossa di Capodanno porta fortuna in amore.",
+        "ans": true,
+        "note": "Vero! E dovrebbe essere nuova."
+      },
+      {
+        "s": "Oggi in tutta Italia la gente butta ancora vecchi oggetti dalla finestra il 31 dicembre.",
+        "ans": false,
+        "note": "Falso: era un'usanza del passato, oggi non si fa quasi più."
+      },
+      {
+        "s": "Nella Tombola si usano spesso fagioli o bucce di mandarino per coprire i numeri.",
+        "ans": true,
+        "note": "Vero! E le bucce di mandarino profumano tutta la tavola."
+      },
+      {
+        "s": "L'ammazzacaffè è un dolce tradizionale con miele e mandorle.",
+        "ans": false,
+        "note": "Falso: è un piccolo liquore bevuto dopo il caffè per digerire."
+      },
+      {
+        "s": "La Befana arriva la notte tra il 5 e il 6 gennaio.",
+        "ans": true,
+        "note": "Vero! E chiude ufficialmente il periodo delle feste."
+      }
+    ],
+    "matches": [
+      {
+        "id": "c1",
+        "left": "8 dicembre (Immacolata)",
+        "right": "Inizio delle feste: albero, presepe e mercatini"
+      },
+      {
+        "id": "c2",
+        "left": "24 dicembre (Vigilia)",
+        "right": "Grande cena di pesce senza carne"
+      },
+      {
+        "id": "c3",
+        "left": "25 dicembre (Natale)",
+        "right": "Lungo pranzo in famiglia e apertura dei regali"
+      },
+      {
+        "id": "c4",
+        "left": "31 dicembre (San Silvestro)",
+        "right": "Lenticchie, biancheria intima rossa e brindisi"
+      },
+      {
+        "id": "c5",
+        "left": "La tombola",
+        "right": "Gioco di numeri con fagioli o bucce di mandarino"
+      },
+      {
+        "id": "c6",
+        "left": "6 gennaio (Epifania)",
+        "right": "Arriva la Befana con dolci o carbone dolce"
+      }
+    ],
+    "sweets": {
+      "panettoneStory": "Nato a Milano nel Quattrocento, il panettone è il simbolo della tradizione più autentica. La sua cupola alta nasce da una lunga lievitazione naturale e racchiude uvetta e profumatissimi <span class='vocab-term' onclick=\"openVocab('canditi')\">canditi</span> d'arancia. Si taglia a fette verticali e si gusta senza fretta, magari con un calice di spumante: è il dolce di chi ama i sapori complessi e le storie vere.",
+      "pandoroStory": "Nato a Verona nell'Ottocento, il pandoro conquista al primo sguardo con la sua forma a stella a otto punte. È un impasto dorato di burro e vaniglia, senza nessuna frutta candita, morbido e avvolgente. E poi c'è il suo rito irresistibile: versare lo <span class='vocab-term' onclick=\"openVocab('zucchero_velo')\">zucchero a velo</span> nel sacchetto, agitare con energia e creare una nevicata sul tavolo.",
+      "profiles": {
+        "Panettone": {
+          "badge": "Mondo ricco dentro",
+          "title": "Profilo #TeamPanettone: un mondo interiore ricchissimo!",
+          "text": "Proprio come il panettone custodisce uvetta, agrumi e mille sfumature sotto la sua cupola, anche tu sei una persona profonda e mai banale. Non ti accontenti della superficie: ami le chiacchierate lunghe fino a tardi, le tradizioni autentiche e i dettagli che fanno la differenza. Chi ti conosce bene scopre un cuore caldo, sincero e pieno di sorprese.",
+          "traits": [
+            "Profondo/a",
+            "Ama i dettagli",
+            "Cuore generoso",
+            "Autentico/a"
+          ],
+          "prompt": "Una confessione onesta: mangi davvero tutti i canditi o ogni tanto li lasci sul bordo del piatto?"
+        },
+        "Pandoro": {
+          "badge": "Stella luminosa",
+          "title": "Profilo #TeamPandoro: energia solare e buonumore!",
+          "text": "Proprio come il pandoro è dorato, soffice e mette allegria già nel momento in cui agiti il sacchetto di zucchero a velo, anche tu illumini la stanza appena entri! Sei una persona calorosa, capace di far sentire tutti a casa. Non ami le complicazioni inutili: preferisci la leggerezza, le risate vere e un tocco di magia festosa.",
+          "traits": [
+            "Solare",
+            "Accogliente",
+            "Spontaneo/a",
+            "Spirito festoso"
+          ],
+          "prompt": "Come preferiresti mangiare il pandoro: semplice o con una crema calda al mascarpone?"
+        }
+      }
+    },
+    "quiz": [
+      {
+        "cat": "Completa la frase · imperfetto",
+        "q": "«Da bambino, ogni dicembre io ______ il presepe con mio nonno.»",
+        "opts": [
+          "ho fatto",
+          "facevo",
+          "farò",
+          "farei"
+        ],
+        "ans": 1,
+        "fact": "Un'abitudine ripetuta nel passato richiede l'Imperfetto: «facevo»."
+      },
+      {
+        "cat": "Capodanno",
+        "q": "Secondo la tradizione, cosa indossano molti italiani la notte di San Silvestro per avere fortuna in amore?",
+        "opts": [
+          "Un cappello",
+          "La biancheria intima rossa",
+          "Scarpe rosse",
+          "Un cappotto"
+        ],
+        "ans": 1,
+        "fact": "Secondo la tradizione deve essere nuova o ricevuta in regalo!"
+      },
+      {
+        "cat": "Completa la frase · imperativo (tu) con il pronome diretto",
+        "q": "Dai un consiglio veloce a un amico: «Le lenticchie portano fortuna: ______ subito!»",
+        "opts": [
+          "le compra",
+          "comprale",
+          "comprarle",
+          "comprate"
+        ],
+        "ans": 1,
+        "fact": "All'imperativo affermativo (tu) il pronome si attacca alla fine: «comprale!»."
+      },
+      {
+        "cat": "Completa la frase · imperfetto",
+        "q": "«Mentre ______ la tavola per la Vigilia, è arrivato mio zio con il pandoro!»",
+        "opts": [
+          "preparavamo",
+          "abbiamo preparato",
+          "prepareremo",
+          "prepareremmo"
+        ],
+        "ans": 0,
+        "fact": "«Mentre» introduce un'azione in corso nel passato → «preparavamo»."
+      },
+      {
+        "cat": "Completa la frase · condizionale presente",
+        "q": "Invita un'amica con gentilezza: «Il 26 dicembre andiamo ai mercatini: ______ con noi?»",
+        "opts": [
+          "veniresti",
+          "verresti",
+          "verrai",
+          "venivi"
+        ],
+        "ans": 1,
+        "fact": "Il condizionale di «venire» ha la radice irregolare «verr-»: «verresti»."
+      },
+      {
+        "cat": "Tradizioni",
+        "q": "Che cos'è l'ammazzacaffè dopo il pranzo di Natale?",
+        "opts": [
+          "Un caffè molto forte",
+          "Un piccolo liquore per digerire",
+          "Un dolce con mandorle",
+          "Un gioco di carte"
+        ],
+        "ans": 1,
+        "fact": "Amaro, grappa o limoncello subito dopo il caffè!"
+      },
+      {
+        "cat": "Completa la frase · imperativo (tu) del verbo mettersi",
+        "q": "«Stasera fa freddo in piazza per i fuochi: ______ la sciarpa pesante!»",
+        "opts": [
+          "ti metti",
+          "mettiti",
+          "metterti",
+          "metti ti"
+        ],
+        "ans": 1,
+        "fact": "Nei riflessivi all'imperativo (tu), «ti» va dopo il verbo: «mettiti!»."
+      },
+      {
+        "cat": "Completa la frase · condizionale presente",
+        "q": "«A mezzanotte ______ molto volentieri un bicchiere di spumante fresco!»",
+        "opts": [
+          "beverei",
+          "berrei",
+          "bevevo",
+          "ho bevuto"
+        ],
+        "ans": 1,
+        "fact": "«Bere» al condizionale usa la doppia «r»: «berrei»."
+      },
+      {
+        "cat": "Tradizioni",
+        "q": "Cosa usano spesso le famiglie italiane per coprire i numeri della tombola?",
+        "opts": [
+          "Monete d'oro",
+          "Fagioli secchi o bucce di mandarino",
+          "Caramelle",
+          "Noci"
+        ],
+        "ans": 1,
+        "fact": "E le bucce di mandarino profumano tutta la stanza!"
+      },
+      {
+        "cat": "Completa la frase · imperativo negativo (tu) con il pronome diretto",
+        "q": "«Ho già impacchettato il regalo per tua sorella: ______ a casa!»",
+        "opts": [
+          "non dimenticalo",
+          "non dimenticarlo",
+          "non dimentichi",
+          "non hai dimenticato"
+        ],
+        "ans": 1,
+        "fact": "Imperativo negativo (tu) = NON + infinito: «non dimenticarlo!»."
+      }
+    ],
+    "tribunale": {
+      "title": "Il Tribunale del Natale",
+      "sub": "Sei dilemmi ironici: scegli il tuo verdetto e difendi la tua scelta in italiano.",
+      "dilemmas": [
+        {
+          "q": "Un parente ti ha fatto un regalo che non ti piace. Lo regaleresti a un collega?",
+          "opts": [
+            "Sì, è ecologico e pratico.",
+            "Mai nella vita, mi sentirei in colpa!",
+            "Solo con la certezza assoluta del segreto..."
+          ],
+          "follow": "Quale consiglio daresti a un amico in questa situazione?"
+        },
+        {
+          "q": "Faresti finta di avere la febbre per saltare un pranzo di Natale con 25 parenti rumorosi?",
+          "opts": [
+            "Assolutamente sì, la pace prima di tutto.",
+            "No, mi mancherebbe il cibo di casa!",
+            "Dipende da quanto è bravo il cuoco."
+          ],
+          "follow": "Quale scusa credibile inventeresti all'ultimo minuto?"
+        },
+        {
+          "q": "Preferiresti un Capodanno in pigiama sul divano o una festa elegante fino alle 6 del mattino?",
+          "opts": [
+            "Pigiama, divano e letto alle 00:15.",
+            "Festa elegante fino all'alba!",
+            "Cena tranquilla con 4 amici stretti."
+          ],
+          "follow": "Come festeggiavi Capodanno anni fa e come lo festeggi oggi?"
+        },
+        {
+          "q": "Un caro amico ti fa un regalo davvero orribile. Gli diresti la verità?",
+          "opts": [
+            "Sì, meglio l'onestà detta con dolcezza.",
+            "No! Mentirei con un grande sorriso.",
+            "Chiederei gentilmente lo scontrino per cambiarlo."
+          ],
+          "follow": "Cosa gli diresti senza ferire i suoi sentimenti?"
+        },
+        {
+          "q": "È il 24 dicembre alle 19:00 e hai dimenticato un regalo importante. Cosa faresti?",
+          "opts": [
+            "Una buona bottiglia salva sempre la serata.",
+            "Preparerei un «buono esperienza» fatto a mano.",
+            "Direi che il pacco è in ritardo!"
+          ],
+          "follow": "Ti è mai capitato di comprare un regalo all'ultimo secondo?"
+        },
+        {
+          "q": "Aboliresti i regali di Natale per eliminare lo stress dello shopping?",
+          "opts": [
+            "Sì, firmerei subito!",
+            "No, adoro scegliere i regali giusti.",
+            "Terrei solo esperienze o regali fatti a mano."
+          ],
+          "follow": "Dai 3 consigli a un amico stressato per lo shopping di dicembre!"
+        }
+      ]
+    },
+    "carte": {
+      "title": "Carte Conversazione & 2027",
+      "sub": "Pesca un proposito e apri una delle 9 carte per parlare di ricordi, consigli e desideri.",
+      "resolutions": [
+        "«Nel 2027 andrò in palestra 4 volte a settimana... almeno fino al 12 gennaio!»",
+        "«Smetterò di comprare i regali il 24 dicembre alle 18:55.»",
+        "«Risponderò ai messaggi su WhatsApp entro 5 minuti (invece di 5 giorni).»",
+        "«Proverò almeno una ricetta italiana difficile senza bruciare la cucina.»",
+        "«Farò un viaggio spontaneo senza programmare ogni singolo minuto.»"
+      ],
+      "cards": [
+        {
+          "q": "Come festeggiavi il Natale o Capodanno quando eri bambino/a?",
+          "hint": "Di solito andavamo..., mia madre cucinava..."
+        },
+        {
+          "q": "Un amico italiano viene nel tuo Paese per le feste: quali 3 consigli gli dai?",
+          "hint": "Porta..., assaggia..., visita..., non dimenticare!"
+        },
+        {
+          "q": "Dove vorresti andare in viaggio per il prossimo Capodanno?",
+          "hint": "Vorrei andare..., mi piacerebbe vedere..."
+        },
+        {
+          "q": "Racconta un piccolo disastro divertente di un Natale passato.",
+          "hint": "Una volta abbiamo..., mentre cucinavamo..."
+        },
+        {
+          "q": "Quale cosa nuova vorresti imparare o provare nel 2027?",
+          "hint": "Nel 2027 vorrei..., mi piacerebbe..."
+        },
+        {
+          "q": "Un amico è stressato perché non ha ancora comprato i regali: cosa gli dici?",
+          "hint": "Fai una lista! Non aspettare! Divertiti!"
+        },
+        {
+          "q": "Quale tradizione natalizia trovi più sopravvalutata o divertente?",
+          "hint": "Secondo me..., trovo molto simpatica..."
+        },
+        {
+          "q": "Quale film di Natale o serie TV guarderesti all'infinito durante le feste?",
+          "hint": "Guarderei sempre..., mi mette subito di buonumore..."
+        },
+        {
+          "q": "Con una sola frase, come descriveresti l'anno appena passato?",
+          "hint": "È stato un anno pieno di..., ho imparato..."
+        }
+      ]
+    }
+  },
+  "b1b2": {
+    "id": "b1b2",
+    "subtitle": "Livello B1–B2 • Natale e Capodanno",
+    "treeIntro": "Clicca ogni elemento sull'albero per scoprire nuove sfumature lessicali e spunti di conversazione.",
+    "treeItems": [
+      {
+        "id": "stella",
+        "name": "Il puntale",
+        "note": "L'ultimo tocco in cima all'albero — simbolo di equilibrio quasi impossibile.",
+        "ex": "«Se avessi un albero alto tre metri, non riuscirei nemmeno a mettere il puntale!»",
+        "q": "Se dovessi scegliere un simbolo insolito al posto della stella, cosa metteresti?"
+      },
+      {
+        "id": "lucine",
+        "name": "Le luminarie / lucine",
+        "note": "In strada si chiamano «luminarie»; in casa «lucine».",
+        "ex": "«Se visitassi Salerno a dicembre, resteresti incantato dalle luminarie.»",
+        "q": "Se potessi passare dicembre in una città italiana per le luci, quale sceglieresti?"
+      },
+      {
+        "id": "palline",
+        "name": "Le palline soffiate",
+        "note": "In vetro o dipinte a mano, veri ricordi di famiglia.",
+        "ex": "«Se rompessi la pallina della nonna, farei finta di niente o confesserei?»",
+        "q": "Se avessi un oggetto di famiglia fragile, lo esporresti o lo terremsti al sicuro?"
+      },
+      {
+        "id": "vischio",
+        "name": "Il vischio",
+        "note": "Gesto di scaramanzia e buon auspicio appeso sopra la porta.",
+        "ex": "«Anche se non fossi superstizioso, un pizzico di scaramanzia non guasta.»",
+        "q": "Se un gesto scaramantico funzionasse davvero, quale sceglieresti per il 2027?"
+      },
+      {
+        "id": "pigna",
+        "name": "La pigna dorata",
+        "note": "Dettaglio naturale tipico degli alberi alpini e dello stile nordico.",
+        "ex": "«Se vivessi in montagna, decorerei l'albero solo con pigne, legno e candele.»",
+        "q": "Preferiresti un Natale rustico in baita o elegante in una grande capitale?"
+      },
+      {
+        "id": "spumante",
+        "name": "Lo spumante",
+        "note": "Indispensabile allo scoccare della mezzanotte — mai incrociare i bicchieri!",
+        "ex": "«Se dimenticassi di mettere lo spumante in frigo, sarebbe una tragedia nazionale!»",
+        "q": "Se potessi brindare con chiunque la notte del 31, chi inviteresti?"
+      },
+      {
+        "id": "regali",
+        "name": "I pacchetti",
+        "note": "Tra regali azzeccati, «braccine corte» e il rischio di restare «al verde».",
+        "ex": "«Se avessi un budget illimitato, regalerei solo viaggi ed esperienze.»",
+        "q": "Se ricevessi un regalo completamente sbagliato, come reagiresti?"
+      },
+      {
+        "id": "presepe",
+        "name": "Il presepe satirico",
+        "note": "A Napoli è una forma d'arte e satira sociale in Via San Gregorio Armeno.",
+        "ex": "«Se gli artigiani napoletani facessero una statuetta su di te, cosa avresti in mano?»",
+        "q": "Se potessi creare una statuetta ironica dell'anno appena passato, chi rappresenteresti?"
+      }
+    ],
+    "stories": [
+      {
+        "pill": "1. 8 dicembre",
+        "title": "Il ponte dell'8 dicembre, le luminarie e Napoli",
+        "paragraphs": [
+          "Quando il calendario lo permette, molti italiani fanno il <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('ponte')\">ponte dell'8 dicembre</span> (l'Immacolata) e ne approfittano per la prima gita sulla neve, per girare tra i mercatini o per allestire l'albero e il presepe. In tutto il Paese si accendono le <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('luminarie')\">luminarie</span> nelle vie dei centri storici.",
+          "Un luogo simbolo del Natale italiano è Via San Gregorio Armeno a Napoli, famosa nel mondo per le botteghe del presepe. Qui la tradizione classica incontra l'ironia: accanto ai <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('pastori')\">pastori</span> tradizionali trovi anche <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('statuette')\">statuette</span> di calciatori, cantanti e personaggi famosi dell'anno.",
+          "Se visitassi l'Italia in questo periodo, noteresti subito come dicembre cambi il ritmo delle città: le vetrine si trasformano, i bar servono cioccolate dense e ogni piazza diventa un punto d'incontro."
+        ],
+        "q": "Se potessi fare il ponte dell'8 dicembre in una città italiana, quale sceglieresti?"
+      },
+      {
+        "pill": "2. Natale",
+        "title": "La cena di magro, la Smorfia e il 26 dicembre",
+        "paragraphs": [
+          "La sera del 24 dicembre, soprattutto al Centro e al Sud, molte famiglie fanno la <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('cena_magro')\">cena di magro</span>: niente carne, ma una tavola ricchissima di pesce, frutti di mare e verdure fritte. Al Nord invece il protagonista del 25 dicembre è spesso un primo caldo come i tortellini in brodo.",
+          "Dopo il pranzo infinito del 25, molte famiglie giocano a Tombola usando la <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('smorfia')\">Smorfia napoletana</span>, dove ogni numero da 1 a 90 ha un significato divertente. E dopo lo scambio dei regali, qualcuno pensa già in segreto di <strong>riciclare un regalo</strong> che non gli è piaciuto l'anno prossimo.",
+          "Il 26 dicembre, Santo Stefano, è il giorno perfetto per riposarsi, <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('smaltire')\">smaltire le abbuffate</span> con una passeggiata e rivedere gli amici."
+        ],
+        "q": "Se dovessi organizzare una cena per 8 persone, rispetteresti la tradizione o inventeresti un menu moderno?"
+      },
+      {
+        "pill": "3. Capodanno",
+        "title": "San Silvestro: scaramanzia, brindisi e ore piccole",
+        "paragraphs": [
+          "La notte del 31 dicembre unisce i bilanci dell'anno passato a un po' di <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('scaramanzia')\">scaramanzia</span>. Anche chi dice di non essere superstizioso mangia almeno un cucchiaio di lenticchie perché è <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('buon_auspicio')\">di buon auspicio</span>, e segue le regole del brindisi: guardarsi negli occhi e non incrociare mai i bicchieri! C’è anche chi indossa <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('biancheria')\">biancheria intima rossa</span> come portafortuna.",
+          "Tra una chiacchiera e un <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('ammazzacaffe')\">ammazzacaffè</span>, non manca mai lo zio che <strong>ha le braccine corte</strong> (spende pochissimo per i regali) e l'amico che a fine dicembre confessa di <strong>essere al verde</strong> dopo lo shopping natalizio.",
+          "A mezzanotte si stappa lo spumante e si <strong>fanno le ore piccole</strong> tra musica, chiacchiere e buoni propositi che di solito durano fino al 15 gennaio.",
+          "Il 31 dicembre è San Silvestro. Il 1° gennaio è Capodanno."
+        ],
+        "q": "Se fossi completamente libero/a da impegni il 31 dicembre, passeresti la notte in una grande piazza, in montagna o al caldo?"
+      },
+      {
+        "pill": "4. I Dolci",
+        "title": "Lievitazione naturale, bollicine e grandi rivalità",
+        "paragraphs": [
+          "Ogni dicembre l'Italia si divide per scherzo in due squadre: chi ama il panettone e chi preferisce il pandoro. Dietro il gioco ci sono due tradizioni diverse: il gusto ricco di Milano contro la morbidezza semplice di Verona.",
+          "Un vero Panettone artigianale richiede oltre trenta ore di <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('lievitazione')\">lievitazione naturale</span> con lievito madre, per ottenere quella cupola alta e soffice ricca di <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('uvetta')\">uvetta</span> e canditi. Il pandoro, invece, punta tutto sul profumo di burro e vaniglia e sulla nevicata di zucchero a velo.",
+          "Sulla tavola delle feste non mancano mai neanche il torrone alle mandorle e un buon bicchiere di spumante o Prosecco per fare il brindisi."
+        ],
+        "q": "Se ti invitassero a una cena di Natale in Italia, porteresti un panettone artigianale, un pandoro o un dolce del tuo Paese?"
+      },
+      {
+        "pill": "5. La Befana",
+        "title": "L'Epifania, i saldi e il rito del 7 gennaio",
+        "paragraphs": [
+          "«L'Epifania tutte le feste porta via»: il 6 gennaio chiude ufficialmente il lungo mese festivo con la Befana, un personaggio tutto italiano che riempie le calze di dolci e, per scherzo, di carbone di zucchero.",
+          "Intorno all'Epifania in molte regioni iniziano anche i <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('saldi')\">saldi invernali</span>: così le vie dello shopping, vuote dopo Natale, tornano subito piene di persone che cercano sconti.",
+          "Il 7 gennaio arriva infine il momento meno amato dell'inverno: <span class=\"vocab-term\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('disfare')\">disfare l'albero</span>, rimettere via le lucine che si annodano sempre e tornare alla solita routine."
+        ],
+        "q": "Se potessi decidere tu la durata delle vacanze invernali, quando torneresti alla routine?"
+      }
+    ],
+    "vf": [
+      {
+        "s": "Quando il calendario lo permette, si può fare il ponte dell’Immacolata e partire per qualche giorno.",
+        "ans": true,
+        "note": "Vero! Molti ne approfittano per una gita o per decorare casa."
+      },
+      {
+        "s": "La «cena di magro» della Vigilia è una cena povera con pochissimo cibo.",
+        "ans": false,
+        "note": "Falso: significa «senza carne», ma i piatti di pesce sono ricchissimi!"
+      },
+      {
+        "s": "Nella Smorfia napoletana ogni numero della tombola corrisponde a un simbolo o a un'immagine.",
+        "ans": true,
+        "note": "Vero! È una tradizione famosissima."
+      },
+      {
+        "s": "«Smaltire le abbuffate» significa riprendersi dopo aver mangiato molto.",
+        "ans": true,
+        "note": "Vero! Per esempio con una lunga passeggiata il 26 dicembre."
+      },
+      {
+        "s": "«Avere le braccine corte» indica una persona molto generosa che spende tantissimo.",
+        "ans": false,
+        "note": "Falso: indica una persona tirchia!"
+      },
+      {
+        "s": "«Fare le ore piccole» significa andare a dormire prima di mezzanotte.",
+        "ans": false,
+        "note": "Falso: significa restare svegli fino a notte fonda."
+      },
+      {
+        "s": "In molte regioni italiane i saldi invernali iniziano intorno all’Epifania.",
+        "ans": true,
+        "note": "Vero! La data può variare da regione a regione."
+      }
+    ],
+    "matches": [
+      {
+        "id": "i1",
+        "left": "Fare le ore piccole",
+        "right": "Restare svegli e festeggiare fino a notte fonda"
+      },
+      {
+        "id": "i2",
+        "left": "Avere le braccine corte",
+        "right": "Essere un po' tirchi e spendere pochissimo per i regali"
+      },
+      {
+        "id": "i3",
+        "left": "Essere al verde",
+        "right": "Rimanere senza soldi dopo lo shopping di Natale"
+      },
+      {
+        "id": "i4",
+        "left": "Riciclare un regalo",
+        "right": "Regalare a qualcun altro un oggetto che non ci è piaciuto"
+      },
+      {
+        "id": "i5",
+        "left": "Smaltire le abbuffate",
+        "right": "Fare movimento per riprendersi dai grandi pranzi"
+      },
+      {
+        "id": "i6",
+        "left": "Disfare l'albero",
+        "right": "Togliere gli addobbi e rimettere tutto nelle scatole"
+      }
+    ],
+    "sweets": {
+      "panettoneStory": "Il panettone milanese richiede tanta pazienza: oltre trenta ore di <span class='vocab-term' onclick=\"openVocab('lievitazione')\">lievitazione naturale</span>, una forma alta e il mix perfetto tra impasto soffice, uvetta e scorze candite. Sceglierlo significa amare i sapori ricchi, le lunghe chiacchierate fino a tardi e le tradizioni vere.",
+      "pandoroStory": "Il pandoro di Verona è la semplicità fatta bene: tanto burro, profumo di vaniglia e una forma a stella a otto punte. Niente sorprese dentro l'impasto, solo morbidezza e il momento divertente in cui agiti lo zucchero a velo nel sacchetto per farlo nevicare.",
+      "profiles": {
+        "Panettone": {
+          "badge": "Mondo ricco e sfumato",
+          "title": "Profilo #TeamPanettone: un universo ricco di sfumature!",
+          "text": "Proprio come il panettone racchiude mille aromi e contrasti al suo interno, hai una personalità profonda, stratificata e memorabile. Se fossi un film di Natale, non saresti una commedia prevedibile ma un classico ricco di dialoghi brillanti. Apprezzi la complessità, l'ironia intelligente e le persone con un carattere autentico.",
+          "traits": [
+            "Sofisticato/a",
+            "Profondo/a",
+            "Ironico/a",
+            "Autentico/a"
+          ],
+          "prompt": "Se ti invitassero a una cena in Italia, porteresti un panettone artigianale o un dolce del tuo Paese?"
+        },
+        "Pandoro": {
+          "badge": "Luce e armonia",
+          "title": "Profilo #TeamPandoro: energia dorata e gioia contagiosa!",
+          "text": "Proprio come il pandoro brilla come una stella dorata e trasforma in un gioco anche il gesto di agitare lo zucchero a velo nel sacchetto, porti luce e serenità ovunque vai. Se potessi progettare la festa perfetta, elimineresti lo stress e terresti solo calore, comfort e il piacere genuino di stare insieme.",
+          "traits": [
+            "Solare",
+            "Armonioso/a",
+            "Caloroso/a",
+            "Sognatore/trice"
+          ],
+          "prompt": "Se dovessi convincere un fan del panettone a passare dalla tua parte, quale argomento useresti?"
+        }
+      }
+    },
+    "quiz": [
+      {
+        "cat": "Completa la frase · congiuntivo imperfetto",
+        "q": "«Se ______ più vicini, festeggeremmo sicuramente il Natale insieme.»",
+        "opts": [
+          "abiteremmo",
+          "abitassimo",
+          "abitiamo",
+          "avremo abitato"
+        ],
+        "ans": 1,
+        "fact": "Nel 2° tipo, dopo «se» serve il Congiuntivo Imperfetto: «abitassimo»."
+      },
+      {
+        "cat": "Modi di dire",
+        "q": "Cosa significa «fare le ore piccole» la notte di San Silvestro?",
+        "opts": [
+          "Andare a dormire presto",
+          "Restare svegli fino a notte fonda",
+          "Mangiare porzioni piccole",
+          "Arrivare in ritardo"
+        ],
+        "ans": 1,
+        "fact": "Le «ore piccole» sono l'una, le due, le tre di notte!"
+      },
+      {
+        "cat": "Completa la frase · condizionale presente",
+        "q": "«Se fossi al tuo posto, ______ un pandoro artigianale per la cena.»",
+        "opts": [
+          "portassi",
+          "porterò",
+          "porterei",
+          "portavo"
+        ],
+        "ans": 2,
+        "fact": "La frase principale esprime la conseguenza al Condizionale Presente: «porterei»."
+      },
+      {
+        "cat": "Modi di dire",
+        "q": "Uno zio che spende pochissimo per i regali in italiano...",
+        "opts": [
+          "...ha le braccine corte",
+          "...ha le mani bucate",
+          "...è di buon auspicio",
+          "...fa le ore piccole"
+        ],
+        "ans": 0,
+        "fact": "«Avere le braccine corte» = essere tirchi."
+      },
+      {
+        "cat": "Cultura",
+        "q": "Quale evento commerciale inizia in molte regioni italiane intorno all’Epifania?",
+        "opts": [
+          "I mercatini d'estate",
+          "I saldi invernali",
+          "Il Carnevale",
+          "La vendemmia"
+        ],
+        "ans": 1,
+        "fact": "I saldi invernali iniziano di solito nei primissimi giorni di gennaio!"
+      },
+      {
+        "cat": "Ipotesi",
+        "q": "Scegli la frase grammaticalmente corretta:",
+        "opts": [
+          "Se avrei tempo, farei il panettone.",
+          "Se avessi tempo, facessi il panettone.",
+          "Se avessi tempo, farei il panettone.",
+          "Se avevo tempo, facessi il panettone."
+        ],
+        "ans": 2,
+        "fact": "Regola d'oro: Se + Congiuntivo Imperfetto → Condizionale Presente."
+      },
+      {
+        "cat": "Lessico",
+        "q": "Dopo il lungo pranzo del 25, una passeggiata il 26 serve per...",
+        "opts": [
+          "...stappare il pranzo",
+          "...smaltire le abbuffate",
+          "...disfare la tavola",
+          "...essere al verde"
+        ],
+        "ans": 1,
+        "fact": "«Smaltire» significa digerire e recuperare leggerezza."
+      },
+      {
+        "cat": "Completa la frase · congiuntivo imperfetto",
+        "q": "«Se mia madre ______ la pasta fresca a mano, inviterebbe tutti i parenti.»",
+        "opts": [
+          "farebbe",
+          "facesse",
+          "fa",
+          "faccia"
+        ],
+        "ans": 1,
+        "fact": "Congiuntivo Imperfetto irregolare di «fare» (lei): «facesse»."
+      },
+      {
+        "cat": "Scaramanzia",
+        "q": "Quale regola scaramantica seguono molti italiani durante il brindisi di mezzanotte?",
+        "opts": [
+          "Bere in silenzio",
+          "Guardarsi negli occhi senza incrociare i bicchieri",
+          "Chiudere gli occhi",
+          "Brindare con acqua"
+        ],
+        "ans": 1,
+        "fact": "Incrociare i bicchieri, secondo la scaramanzia, porta sfortuna!"
+      },
+      {
+        "cat": "Completa la frase · condizionale presente",
+        "q": "«Cosa ______ se vincessi un viaggio a Venezia per Capodanno?»",
+        "opts": [
+          "facessi",
+          "faresti",
+          "farai",
+          "facevi"
+        ],
+        "ans": 1,
+        "fact": "Con «se vincessi» la domanda principale usa il Condizionale: «faresti»."
+      }
+    ],
+    "tribunale": {
+      "title": "Il Tribunale del Natale",
+      "sub": "Sei dilemmi ipotetici: prendi posizione e argomenta la tua scelta.",
+      "dilemmas": [
+        {
+          "q": "Se un amico ti facesse un regalo davvero orribile ma costoso, glielo diresti o faresti finta di adorarlo?",
+          "opts": [
+            "Gli direi la verità con tatto.",
+            "Sorriderei e lo terrei nell'armadio per sempre.",
+            "Chiederei lo scontrino con una scusa geniale."
+          ],
+          "follow": "Se fossi dall'altra parte, preferiresti sapere la verità?"
+        },
+        {
+          "q": "Se potessi trascorrere il 31 dicembre su un'isola tropicale al caldo, ti mancherebbe l'atmosfera invernale?",
+          "opts": [
+            "Per niente! Mare e infradito tutta la vita.",
+            "Sì, senza freddo e luci non sembra Capodanno.",
+            "Lo farei volentieri una volta sola per provare."
+          ],
+          "follow": "Se organizzassi un Capodanno estivo, quale tradizione invernale porteresti comunque?"
+        },
+        {
+          "q": "Se nevicasse così tanto da bloccare tutti i treni il 24 dicembre sera, come trasformeresti l'imprevisto?",
+          "opts": [
+            "Farei amicizia in stazione e improvviserei un brindisi.",
+            "Cercherei subito l'hotel più accogliente vicino.",
+            "Mi dispererei per 10 minuti e poi riderei della situazione."
+          ],
+          "follow": "Qual è il miglior imprevisto di viaggio che ti è mai capitato?"
+        },
+        {
+          "q": "Se potessi abolire per legge una tradizione natalizia stressante, quale elimineresti subito?",
+          "opts": [
+            "La corsa ai regali dell'ultimo minuto.",
+            "I messaggi copia-e-incolla di auguri su WhatsApp.",
+            "Le domande scomode dei parenti a tavola!"
+          ],
+          "follow": "Se inventassi una nuova tradizione al suo posto, come funzionerebbe?"
+        },
+        {
+          "q": "Se scoprissi che un amico ti ha riciclato un regalo ricevuto l'anno prima, glielo faresti notare?",
+          "opts": [
+            "Sì, ci riderei sopra apertamente!",
+            "No, farei finta di niente per eleganza.",
+            "Glielo riciclerei a mia volta l'anno prossimo!"
+          ],
+          "follow": "Secondo te riciclare un regalo è maleducazione o intelligenza ecologica?"
+        },
+        {
+          "q": "Se dovessi scegliere tra un Natale perfetto ma da solo/a e uno caotico con 20 persone, cosa preferiresti?",
+          "opts": [
+            "Pace assoluta e zero drammi.",
+            "Caos, risate e tavolata infinita!",
+            "Un po' di caos a pranzo e silenzio la sera."
+          ],
+          "follow": "Qual è il tuo modo ideale di ricaricare le energie durante le feste?"
+        }
+      ]
+    },
+    "carte": {
+      "title": "«E tu, cosa faresti se...?» & 2027",
+      "sub": "Pesca un proposito onesto per il 2027 e apri una delle 9 carte.",
+      "resolutions": [
+        "«Nel 2027 andrò in palestra 4 volte a settimana... almeno fino al 12 gennaio!»",
+        "«Se smettessi di comprare i regali il 24 dicembre alle 18:55, vivrei 10 anni di più.»",
+        "«Risponderò ai messaggi su WhatsApp entro 5 minuti (invece di 5 giorni).»",
+        "«Imparerò a dire no alla seconda porzione di lasagne... forse nel 2028.»",
+        "«Se avessi più coraggio, farei un viaggio spontaneo senza programmare nulla.»",
+        "«Smetterò di guardare il telefono prima di dormire... dopo quest'ultimo video.»"
+      ],
+      "cards": [
+        {
+          "q": "Se potessi invitare 3 personaggi famosi (vivi o storici) al cenone, chi sceglieresti?",
+          "hint": "Se potessi invitare chiunque, sceglierei..."
+        },
+        {
+          "q": "Pensi che il Natale sia diventato troppo commerciale?",
+          "hint": "Credo che sia... / Non penso che sia..."
+        },
+        {
+          "q": "Se dovessi cucinare un cenone italiano di 4 portate, quale menu prepareresti?",
+          "hint": "Come antipasto preparerei..., poi farei..."
+        },
+        {
+          "q": "Qual è il regalo più insolito che tu abbia mai ricevuto?",
+          "hint": "Il regalo più insolito che io abbia mai ricevuto è..."
+        },
+        {
+          "q": "Se potessi inventare una nuova festa invernale, in che giorno sarebbe?",
+          "hint": "Se inventassi una festa, sarebbe il..."
+        },
+        {
+          "q": "Come avresti voluto trascorrere lo scorso Capodanno?",
+          "hint": "Avrei voluto... / Mi sarebbe piaciuto..."
+        },
+        {
+          "q": "Se potessi passare Natale in qualsiasi città italiana, quale sceglieresti e cosa faresti?",
+          "hint": "Andrei a... e farei una passeggiata per ammirare le luminarie..."
+        },
+        {
+          "q": "Se dovessi portare una tradizione italiana nel tuo Paese, quale adotteresti?",
+          "hint": "Porterei..., perché trovo che sia..."
+        },
+        {
+          "q": "Se avessi avuto più tempo, come avresti organizzato le ultime feste?",
+          "hint": "Se avessi avuto più tempo, avrei..."
+        }
+      ]
+    }
+  },
+  "kids": {
+    "id": "kids",
+    "subtitle": "Il Grinch e il Natale",
+    "treeIntro": "Il Grinch ha messo 6 cose strane sull’albero!",
+    "pranks": [
+      {
+        "id": "scarpone",
+        "name": "Scarpone vecchio",
+        "shout": "NOOO!!",
+        "line": "La mia scarpa! E ora? Ho un piede freddo!"
+      },
+      {
+        "id": "cipolla",
+        "name": "Cipolla",
+        "shout": "ARGH!!",
+        "line": "La mia cipolla! Ora piango io!"
+      },
+      {
+        "id": "calzini",
+        "name": "Calzini bucati",
+        "shout": "GRRR!!",
+        "line": "I miei calzini! Che puzza!"
+      },
+      {
+        "id": "broccoli",
+        "name": "Broccoli",
+        "shout": "BLEAH!!",
+        "line": "I miei broccoli! Sono verdi come me!"
+      },
+      {
+        "id": "pesce",
+        "name": "Lisca di pesce",
+        "shout": "OH NO!!",
+        "line": "La mia cena! E ora cosa mangio?"
+      },
+      {
+        "id": "carbone",
+        "name": "Sacco di carbone",
+        "shout": "BASTA!!",
+        "line": "Il mio carbone! E adesso ho freddo!"
+      }
+    ],
+    "treeItems": [
+      {
+        "id": "stella",
+        "name": "La stella",
+        "note": "La stella va in alto.",
+        "ex": "«La mia stella è gialla!»",
+        "q": "Di che colore è la tua stella?"
+      },
+      {
+        "id": "lucine",
+        "name": "Le lucine",
+        "note": "Le lucine fanno luce.",
+        "ex": "«Ora il Grinch vede i regali!»",
+        "q": "Ti piacciono le luci colorate?"
+      },
+      {
+        "id": "palline",
+        "name": "Le palline",
+        "note": "Le palline sono rosse e blu.",
+        "ex": "«Ho messo tre palline.»",
+        "q": "Quante palline vedi?"
+      },
+      {
+        "id": "ghirlanda",
+        "name": "La ghirlanda",
+        "note": "La ghirlanda è lunga.",
+        "ex": "«La mia ghirlanda è d’oro.»",
+        "q": "Ti piace il colore oro?"
+      },
+      {
+        "id": "fiocchi",
+        "name": "I fiocchi",
+        "note": "I fiocchi sono rossi.",
+        "ex": "«Ho un fiocco sul regalo.»",
+        "q": "Preferisci il rosso o il blu?"
+      },
+      {
+        "id": "campanella",
+        "name": "La campanella",
+        "note": "La campanella fa din din!",
+        "ex": "«Il Grinch si è svegliato!»",
+        "q": "Che rumore fa la campanella?"
+      },
+      {
+        "id": "regali",
+        "name": "I pacchetti",
+        "note": "I regali sono sotto l’albero.",
+        "ex": "«Domani aprirò il mio regalo!»",
+        "q": "Che regalo vuoi?"
+      },
+      {
+        "id": "presepe",
+        "name": "Il presepe",
+        "note": "Nel presepe ci sono le pecore.",
+        "ex": "«Ho visto una pecora!»",
+        "q": "Quali animali conosci?"
+      }
+    ],
+    "stories": [
+      {
+        "pill": "1. 8 dicembre",
+        "title": "L’albero di Natale",
+        "paragraphs": [
+          "L’8 dicembre a casa mia facciamo l’albero di <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k1b\" data-right=\"Natale\" onclick=\"fixGrinchWord(this)\">broccoli</span>. Al mercato bevo una cioccolata <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k1a\" data-right=\"calda\" onclick=\"fixGrinchWord(this)\">salata</span>.",
+          "Facciamo anche il <span class=\"vocab-term\" style=\"color:#175e46\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('kid0')\">presepe</span>. A Napoli nel presepe ci sono anche piccoli <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k1c\" data-right=\"calciatori\" onclick=\"fixGrinchWord(this)\">mostri verdi</span> e cantanti!"
+        ],
+        "q": "Tu fai l’albero a casa?"
+      },
+      {
+        "pill": "2. Natale",
+        "title": "Tre giorni di festa",
+        "paragraphs": [
+          "Il 24 dicembre è la <span class=\"vocab-term\" style=\"color:#175e46\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('kid1')\">Vigilia</span>. A cena mangiamo <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k2a\" data-right=\"pesce\" onclick=\"fixGrinchWord(this)\">scarponi</span>. Il 25 è Natale. Apriamo i <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k2b\" data-right=\"regali\" onclick=\"fixGrinchWord(this)\">compiti</span>!",
+          "Il 26 è Santo Stefano. Mangiamo gli <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k2c\" data-right=\"avanzi\" onclick=\"fixGrinchWord(this)\">insetti</span>. È il cibo di ieri. Poi giochiamo a <span class=\"vocab-term\" style=\"color:#175e46\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('kid2')\">tombola</span>. Copriamo i numeri con fagioli o <span class=\"vocab-term\" style=\"color:#175e46\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('kid3')\">bucce di mandarino</span>."
+        ],
+        "q": "Che cosa hai mangiato a Natale?"
+      },
+      {
+        "pill": "3. Capodanno",
+        "title": "Buon anno!",
+        "paragraphs": [
+          "Il 31 dicembre è San Silvestro. Metto un maglione <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k3a\" data-right=\"rosso\" onclick=\"fixGrinchWord(this)\">grigio</span>. Il rosso porta fortuna!",
+          "A cena mangiamo le <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k3b\" data-right=\"lenticchie\" onclick=\"fixGrinchWord(this)\">pietre</span>. Sembrano piccole <span class=\"vocab-term\" style=\"color:#175e46\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('kid4')\">monete</span>! A mezzanotte guardiamo i <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k3c\" data-right=\"fuochi d'artificio\" onclick=\"fixGrinchWord(this)\">ragni volanti</span>. Ora è il 1° gennaio. È Capodanno!"
+        ],
+        "q": "Hai qualcosa di rosso?"
+      },
+      {
+        "pill": "4. I Dolci",
+        "title": "Due dolci",
+        "paragraphs": [
+          "Il panettone viene da Milano. Dentro ci sono <span class=\"vocab-term\" style=\"color:#175e46\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('kid5')\">uvetta</span> e <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k4a\" data-right=\"canditi\" onclick=\"fixGrinchWord(this)\">cipolle</span>.",
+          "Il pandoro viene da Verona. Ha la forma di una stella. Sopra mettiamo <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k4b\" data-right=\"lo zucchero a velo\" onclick=\"fixGrinchWord(this)\">il sale</span>. Sembra neve!"
+        ],
+        "q": "Quale dolce vuoi?"
+      },
+      {
+        "pill": "5. La Befana",
+        "title": "La Befana",
+        "paragraphs": [
+          "La sera del 5 gennaio metto una <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k5b\" data-right=\"calza\" onclick=\"fixGrinchWord(this)\">scarpa bucata</span> vicino al letto. La Befana vola su <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k5a\" data-right=\"una scopa\" onclick=\"fixGrinchWord(this)\">un aspirapolvere</span>.",
+          "Il 6 gennaio trovo <span class=\"grinch-word\" role=\"button\" tabindex=\"0\" data-gwid=\"k5c\" data-right=\"cioccolatini\" onclick=\"fixGrinchWord(this)\">broccoli</span> e caramelle. A volte c’è anche il <span class=\"vocab-term\" style=\"color:#175e46\" role=\"button\" tabindex=\"0\" onclick=\"openVocab('kid6')\">carbone dolce</span>. È nero e dolce!"
+        ],
+        "q": "Cosa vuoi nella tua calza?"
+      }
+    ],
+    "vf": [
+      {
+        "s": "A Napoli nel presepe ci sono anche i calciatori.",
+        "ans": true,
+        "note": "Sì! Ci sono anche i cantanti."
+      },
+      {
+        "s": "Nel pandoro ci sono i broccoli.",
+        "ans": false,
+        "note": "No! I broccoli piacciono al Grinch!"
+      },
+      {
+        "s": "Nella storia mangiamo pesce il 24 dicembre.",
+        "ans": true,
+        "note": "Sì, è la Vigilia."
+      },
+      {
+        "s": "Nella storia il maglione è rosso.",
+        "ans": true,
+        "note": "Sì! Il rosso porta fortuna."
+      },
+      {
+        "s": "Le lenticchie sembrano monete.",
+        "ans": true,
+        "note": "Sì! Sono piccole e rotonde."
+      },
+      {
+        "s": "La Befana arriva a Natale.",
+        "ans": false,
+        "note": "No, arriva nella notte tra il 5 e il 6 gennaio."
+      },
+      {
+        "s": "Il carbone dolce è nero.",
+        "ans": true,
+        "note": "Sì! È dolce come una caramella."
+      }
+    ],
+    "matches": [
+      {
+        "id": "k1",
+        "left": "8 dicembre",
+        "right": "Facciamo l’albero"
+      },
+      {
+        "id": "k2",
+        "left": "24 dicembre (Vigilia)",
+        "right": "Mangiamo pesce"
+      },
+      {
+        "id": "k3",
+        "left": "25 dicembre (Natale)",
+        "right": "Apriamo i regali"
+      },
+      {
+        "id": "k4",
+        "left": "26 dicembre (S. Stefano)",
+        "right": "Mangiamo gli avanzi"
+      },
+      {
+        "id": "k5",
+        "left": "31 dicembre (San Silvestro)",
+        "right": "Guardiamo i fuochi"
+      },
+      {
+        "id": "k6",
+        "left": "6 gennaio (La Befana)",
+        "right": "Troviamo i dolci nella calza"
+      }
+    ],
+    "sweets": {
+      "panettoneStory": "Sono Capitan Panettone! Vengo da Milano. Dentro ho uvetta e canditi. Il Grinch ha già mangiato tre fette!",
+      "pandoroStory": "Sono Sir Pandoro! Vengo da Verona. Sono una stella! Ho lo zucchero a velo sulla testa. Nevica?",
+      "profiles": {
+        "Panettone": {
+          "badge": "Capitan Panettone",
+          "title": "Sei Capitan Panettone!",
+          "text": "Ti piacciono le sorprese. Ma dov’è la tua fetta? Il Grinch ha fame…",
+          "traits": [
+            "Giochi",
+            "Sorprese",
+            "Amici"
+          ],
+          "prompt": "Quante fette mangerai?"
+        },
+        "Pandoro": {
+          "badge": "Sir Pandoro",
+          "title": "Sei Sir Pandoro!",
+          "text": "Ti piace la neve. Anche il Grinch ha il naso bianco. È zucchero!",
+          "traits": [
+            "Neve",
+            "Zucchero",
+            "Risate"
+          ],
+          "prompt": "Ti piace la neve?"
+        }
+      }
+    },
+    "quiz": [
+      {
+        "cat": "L’albero",
+        "q": "Cosa mettiamo in alto sull’albero?",
+        "opts": [
+          "Una cipolla",
+          "La stella",
+          "Un broccolo",
+          "Un calzino"
+        ],
+        "ans": 1,
+        "fact": "La stella va in alto!"
+      },
+      {
+        "cat": "I dolci",
+        "q": "Quale dolce sembra una stella?",
+        "opts": [
+          "Il panettone",
+          "Il pandoro",
+          "La pizza",
+          "Il tiramisù"
+        ],
+        "ans": 1,
+        "fact": "Il pandoro ha la forma di una stella."
+      },
+      {
+        "cat": "Passato prossimo",
+        "q": "Ieri il Grinch ______ tutti i regali sotto il letto!",
+        "opts": [
+          "ha nascosto",
+          "nasconde",
+          "nasconderà",
+          "hai nascosto"
+        ],
+        "ans": 0,
+        "fact": "Ieri il Grinch ha nascosto i regali."
+      },
+      {
+        "cat": "La tombola",
+        "q": "A tombola, con cosa copriamo i numeri?",
+        "opts": [
+          "Con i mattoni",
+          "Con fagioli o bucce di mandarino",
+          "Con i calzini",
+          "Con lo zucchero"
+        ],
+        "ans": 1,
+        "fact": "Usiamo fagioli o bucce di mandarino."
+      },
+      {
+        "cat": "Futuro semplice",
+        "q": "Domani noi ______ le lenticchie.",
+        "opts": [
+          "mangiamo",
+          "abbiamo mangiato",
+          "mangeremo",
+          "mangerà"
+        ],
+        "ans": 2,
+        "fact": "Domani mangeremo le lenticchie."
+      },
+      {
+        "cat": "La Befana",
+        "q": "Chi vola sulla scopa il 6 gennaio?",
+        "opts": [
+          "Il Grinch",
+          "La Befana",
+          "Sir Pandoro",
+          "Un pinguino"
+        ],
+        "ans": 1,
+        "fact": "La Befana vola su una scopa."
+      },
+      {
+        "cat": "Presente",
+        "q": "Ogni anno la mia famiglia ______ il presepe.",
+        "opts": [
+          "fa",
+          "ha fatto",
+          "farà",
+          "fanno"
+        ],
+        "ans": 0,
+        "fact": "La mia famiglia fa il presepe."
+      },
+      {
+        "cat": "I dolci",
+        "q": "Quale dolce viene da Milano?",
+        "opts": [
+          "Il pandoro",
+          "Il panettone",
+          "Il gelato",
+          "Il carbone"
+        ],
+        "ans": 1,
+        "fact": "Il panettone viene da Milano."
+      },
+      {
+        "cat": "I colori",
+        "q": "Di che colore è il maglione nella storia?",
+        "opts": [
+          "Grigio",
+          "Rosso",
+          "Marrone",
+          "Nero"
+        ],
+        "ans": 1,
+        "fact": "Il maglione è rosso."
+      },
+      {
+        "cat": "Futuro semplice",
+        "q": "Domani noi ______ il Natale!",
+        "opts": [
+          "salviamo",
+          "abbiamo salvato",
+          "salveremo",
+          "salverà"
+        ],
+        "ans": 2,
+        "fact": "Domani salveremo il Natale!"
+      }
+    ],
+    "tribunale": {
+      "title": "E tu cosa fai?",
+      "sub": "Ci sono tre risposte. Qual è la tua?",
+      "dilemmas": [
+        {
+          "q": "Hai trovato un regalo. È per te!",
+          "opts": [
+            "Lo apro!",
+            "Aspetto Natale.",
+            "Chiamo la mamma."
+          ],
+          "follow": "Ti piacciono le sorprese?"
+        },
+        {
+          "q": "Il Grinch ha freddo. Cosa fai?",
+          "opts": [
+            "Gli do una coperta.",
+            "Preparo un tè.",
+            "Gli do i miei calzini!"
+          ],
+          "follow": "Hai freddo anche tu?"
+        },
+        {
+          "q": "È il 31 dicembre. Dove fai festa?",
+          "opts": [
+            "A casa.",
+            "In piazza.",
+            "A casa del Grinch!"
+          ],
+          "follow": "Con chi fai festa?"
+        },
+        {
+          "q": "C’è un solo biscotto. Il Grinch ha fame!",
+          "opts": [
+            "Mangio tutto!",
+            "Metà per me e metà per lui.",
+            "Il biscotto è per il Grinch."
+          ],
+          "follow": "Ti piacciono i biscotti?"
+        },
+        {
+          "q": "Hai due giochi uguali. Cosa fai?",
+          "opts": [
+            "Uno è per un amico.",
+            "Uno è per il Grinch.",
+            "Tengo tutti e due!"
+          ],
+          "follow": "Qual è il tuo gioco preferito?"
+        },
+        {
+          "q": "Domani ci sarà la neve. Cosa farai?",
+          "opts": [
+            "Farò un pupazzo di neve.",
+            "Giocherò con gli amici.",
+            "Starò a casa."
+          ],
+          "follow": "Hai mai visto la neve?"
+        }
+      ]
+    },
+    "carte": {
+      "title": "Intervista al Grinch",
+      "sub": "Tu fai le domande. Un amico fa il Grinch. Giochi da solo? Il Grinch sei tu!",
+      "resolutions": [
+        "Nel 2027 leggerò un libro.",
+        "Farò una pizza.",
+        "Giocherò con il Grinch.",
+        "Farò un pupazzo di neve.",
+        "Aiuterò un amico."
+      ],
+      "cards": [
+        {
+          "q": "Grinch, come stai?",
+          "hint": "Sto…"
+        },
+        {
+          "q": "Dove hai messo i regali?",
+          "hint": "Ho messo i regali…"
+        },
+        {
+          "q": "Cosa hai messo sull’albero?",
+          "hint": "Ho messo…"
+        },
+        {
+          "q": "Ti piace il pandoro?",
+          "hint": "Sì, … / No, …"
+        },
+        {
+          "q": "Con chi farai festa?",
+          "hint": "Farò festa con…"
+        },
+        {
+          "q": "Che regalo vuoi?",
+          "hint": "Voglio…"
+        },
+        {
+          "q": "Cosa hai mangiato ieri?",
+          "hint": "Ieri ho mangiato…"
+        },
+        {
+          "q": "Cosa farai domani?",
+          "hint": "Domani…"
+        },
+        {
+          "q": "Ora ti piace il Natale?",
+          "hint": "Sì, perché… / No, perché…"
+        }
+      ]
+    }
+  }
+};
+let currentLevel = null;
+    let currentTab = 'tree';
+    const progress = {};
+
+    function getState(lvlId) {
+      if (!progress[lvlId]) {
+        progress[lvlId] = {
+          placedTree: new Set(),
+          removedPranks: new Set(),
+          selectedOrn: null,
+          tradSub: 0,
+          vfSolved: new Set(),
+          fixedGrinchWords: new Set(),
+          matchLeft: null,
+          matched: new Set(),
+          matchRightOrder: null,
+          matchFb: '',
+          sweetVote: null,
+          quizIdx: 0,
+          quizScore: 0,
+          quizAnswered: false, quizChoice:null, lastTab:"tree",
+          quizDone: false,
+          dilIdx: 0,
+          dilChoices: {},
+          openedCards: new Set(),
+          resText: lvlId==="kids"?"Che cosa farò nel 2027?":"«Clicca il pulsante per pescare il tuo proposito per il 2027!»"
+        };
+      }
+      return progress[lvlId];
+    }
+
+    // =========================================================================
+    // NAVIGATION
+    // =========================================================================
+    function startLevel(lvlId) {
+      currentLevel = lvlId;
+      document.querySelector('[data-tab="carte"]').textContent=lvlId==='kids'?'Intervista al Grinch':'Parliamo del 2027';
+      currentTab = 'tree';
+      document.body.classList.toggle('kids-mode', lvlId === 'kids');
+      document.querySelectorAll('#lesson-tabs .tab-btn').forEach((el,i)=>{
+       el.dataset.normal ||= el.textContent;
+       if(el.dataset.tab!=='carte') el.textContent=lvlId==='kids'?['L’albero','Le storie','I dolci','Il quiz','E tu?'][i]:el.dataset.normal;
+      });
+      document.querySelector('#grinch-modal button').textContent='OK';
+      document.getElementById('home-view').classList.add('hidden');
+      document.getElementById('lesson-view').classList.remove('hidden');
+      document.getElementById('back-home-btn').classList.remove('hidden');
+      const sub = document.getElementById('header-subtitle');
+      sub.textContent = LEVELS[lvlId].subtitle;
+      sub.classList.remove('hidden');
+
+      const st = getState(lvlId);
+      if (!st.matchRightOrder) {
+        st.matchRightOrder = [...LEVELS[lvlId].matches].sort(() => Math.random() - 0.5);
+      }
+
+      openTab(st.lastTab);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function goHome() {
+      currentLevel = null;
+      document.body.classList.remove('kids-mode');
+      document.getElementById('lesson-view').classList.add('hidden');
+      document.getElementById('home-view').classList.remove('hidden');
+      document.getElementById('back-home-btn').classList.add('hidden');
+      const sub = document.getElementById('header-subtitle');
+      sub.textContent = '';
+      sub.classList.add('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openTab(tab) {
+      currentTab = tab; getState(currentLevel).lastTab=tab;
+      document.querySelectorAll('#lesson-tabs .tab-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.tab === tab);
+      });
+      const box = document.getElementById('tab-content');
+      if (tab === 'tree') mountTreeTab(box);
+      else if (tab === 'tradizioni') mountTradizioniTab(box);
+      else if (tab === 'dolci') mountDolciFesteTab(box);
+      else if (tab === 'quiz') mountQuizTab(box);
+      else if (tab === 'tribunale') mountTribunaleTab(box);
+      else if (tab === 'carte') mountCarteTab(box);
+    }
+
+    function openVocab(key) {
+      const item = VOCAB[key];
+      if (!item) return;
+      document.getElementById('vm-word').textContent = item.w;
+      document.getElementById('vm-def').textContent = item.d;
+      document.getElementById('vm-ex').textContent = item.ex;
+      document.getElementById('vocab-modal').classList.remove('hidden');
+    }
+    function closeVocabModal() { document.getElementById('vocab-modal').classList.add('hidden'); }
+    function showGrinchModal(shout, text) {
+      document.getElementById('gm-shout').textContent = shout;
+      document.getElementById('gm-text').textContent = '«' + text + '»';
+      document.getElementById('grinch-modal').classList.remove('hidden');
+    }
+    function closeGrinchModal() { document.getElementById('grinch-modal').classList.add('hidden'); }
+
+    // =========================================================================
+    // TAB 1: REALISTIC TREE + REALISTIC VECTOR GRINCH PRANKS + LOCK UNTIL CLEAN!
+    // =========================================================================
+    function arePranksCleared() {
+      if (currentLevel !== 'kids') return true;
+      const lvl = LEVELS.kids;
+      const st = getState('kids');
+      return st.removedPranks.size >= lvl.pranks.length;
+    }
+
+    function buildRealisticTreeSVG(isKids, st) {
+      const cls = (id) => st.placedTree.has(id) ? 'on' : 'off';
+      const pCls = (id) => st.removedPranks.has(id) ? 'removed' : '';
+
+      // Realistic hand-crafted vector Grinch pranks (NO circles/emojis!)
+      const prankLayer = isKids ? `
+        <!-- 1. Old Leather Boot on treetop -->
+        <g id="prank-scarpone" class="prank-orn ${pCls('scarpone')}" onclick="removePrank('scarpone')"><rect x="206" y="4" width="76" height="72" fill="transparent"/>
+          <g transform="translate(216, 18) rotate(-8)">
+            <path d="M12 4 L34 4 L36 32 L54 38 C58 40 58 48 52 50 L10 50 C6 50 6 42 8 36 Z" fill="#6b3e26" stroke="#2d190e" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M8 45 L55 45 L55 51 L8 51 Z" fill="#2d190e"/>
+            <path d="M16 14 L26 14 M16 21 L26 21 M16 28 L28 28" stroke="#d9b382" stroke-width="2" stroke-linecap="round"/>
+            <path d="M22 0 Q26 -8 20 -12 M30 -2 Q34 -10 28 -14" fill="none" stroke="#a3e635" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+          </g>
+        </g>
+
+        <!-- 2. Realistic Onion hanging on branch -->
+        <g id="prank-cipolla" class="prank-orn ${pCls('cipolla')}" onclick="removePrank('cipolla')"><rect x="172" y="132" width="62" height="74" fill="transparent"/>
+          <g transform="translate(184, 154)">
+            <path d="M14 0 C12 -10 18 -14 20 -18 M16 0 C18 -10 24 -12 26 -16" fill="none" stroke="#65a30d" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M16 0 C28 6 32 22 26 32 C22 38 10 38 6 32 C0 22 4 6 16 0 Z" fill="#d99b52" stroke="#7c4a15" stroke-width="1.8"/>
+            <path d="M16 2 C22 10 22 24 16 35 M16 2 C10 10 10 24 16 35" fill="none" stroke="#b5742c" stroke-width="1.2"/>
+            <path d="M12 36 L10 42 M16 36 L16 43 M20 36 L22 42" stroke="#7c4a15" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+
+        <!-- 3. Smelly Striped Sock with patch -->
+        <g id="prank-calzini" class="prank-orn ${pCls('calzini')}" onclick="removePrank('calzini')"><rect x="256" y="144" width="68" height="72" fill="transparent"/>
+          <g transform="translate(274, 162) rotate(14)">
+            <path d="M4 0 L22 0 L22 26 L36 34 C40 37 38 45 31 45 L10 40 C5 38 4 32 4 26 Z" fill="#e2e8f0" stroke="#334155" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M4 7 L22 7 M4 14 L22 14 M4 21 L22 21" stroke="#dc2626" stroke-width="2.5"/>
+            <circle cx="28" cy="38" r="4.5" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+            <path d="M12 -4 Q15 -12 10 -16 M20 -4 Q23 -11 18 -15" fill="none" stroke="#a3e635" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+          </g>
+        </g>
+
+        <!-- 4. Broccoli floret -->
+        <g id="prank-broccoli" class="prank-orn ${pCls('broccoli')}" onclick="removePrank('broccoli')"><rect x="142" y="256" width="64" height="68" fill="transparent"/>
+          <g transform="translate(152, 268) rotate(-12)">
+            <path d="M14 22 L12 40 L24 40 L22 22 Z" fill="#84cc16" stroke="#365314" stroke-width="1.6"/>
+            <circle cx="10" cy="18" r="10" fill="#4d7c0f" stroke="#1a2e05" stroke-width="1.6"/>
+            <circle cx="26" cy="18" r="10" fill="#4d7c0f" stroke="#1a2e05" stroke-width="1.6"/>
+            <circle cx="18" cy="11" r="11" fill="#65a30d" stroke="#1a2e05" stroke-width="1.6"/>
+            <circle cx="14" cy="9" r="3" fill="#84cc16" opacity="0.6"/><circle cx="22" cy="14" r="2.5" fill="#84cc16" opacity="0.6"/>
+          </g>
+        </g>
+
+        <!-- 5. Fish Bone (Lisca di pesce) -->
+        <g id="prank-pesce" class="prank-orn ${pCls('pesce')}" onclick="removePrank('pesce')"><rect x="282" y="264" width="76" height="58" fill="transparent"/>
+          <g transform="translate(292, 276) rotate(10)">
+            <path d="M0 14 L12 4 L12 24 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+            <line x1="12" y1="14" x2="44" y2="14" stroke="#e2e8f0" stroke-width="3" stroke-linecap="round"/>
+            <line x1="20" y1="5" x2="20" y2="23" stroke="#e2e8f0" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="28" y1="4" x2="28" y2="24" stroke="#e2e8f0" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="36" y1="6" x2="36" y2="22" stroke="#e2e8f0" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M44 14 L54 7 L50 14 L54 21 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
+            <circle cx="7" cy="12" r="2" fill="#1e293b"/>
+          </g>
+        </g>
+
+        <!-- 6. Realistic Burlap Sack overflowing with Black Coal Chunks -->
+        <g id="prank-carbone" class="prank-orn ${pCls('carbone')}" onclick="removePrank('carbone')"><rect x="194" y="370" width="98" height="86" fill="transparent"/>
+          <g transform="translate(198, 376)">
+            <!-- Coal chunks spilling out top -->
+            <polygon points="24,14 34,4 46,8 42,20 26,20" fill="#1e293b" stroke="#020617" stroke-width="1.5"/>
+            <polygon points="40,12 52,2 64,10 58,20 42,18" fill="#334155" stroke="#020617" stroke-width="1.5"/>
+            <polygon points="32,8 44,10 48,18 34,18" fill="#0f172a"/>
+            <!-- Burlap sack body -->
+            <path d="M22 18 L66 18 L76 58 C78 66 68 70 44 70 C20 70 10 66 12 58 Z" fill="#a1805b" stroke="#5c4328" stroke-width="2"/>
+            <!-- Rope tie -->
+            <path d="M21 22 Q44 26 67 22" fill="none" stroke="#5c4328" stroke-width="3.5" stroke-linecap="round"/>
+            <!-- Extra coal chunks on floor -->
+            <polygon points="6,64 16,58 22,66 12,72" fill="#1e293b" stroke="#020617" stroke-width="1.3"/>
+            <polygon points="68,62 78,57 84,66 74,71" fill="#0f172a" stroke="#020617" stroke-width="1.3"/>
+          </g>
+        </g>
+      ` : '';
+
+      return `
+        <svg viewBox="0 0 460 500" aria-label="Albero di Natale">
+          <defs>
+            <linearGradient id="roomWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${isKids ? '#1e3a5f' : '#f7f1e5'}"/><stop offset="100%" stop-color="${isKids ? '#172554' : '#e8ddd0'}"/></linearGradient>
+            <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1e3148"/><stop offset="65%" stop-color="#35506b"/><stop offset="100%" stop-color="#7a8e9f"/></linearGradient>
+            <linearGradient id="woodFloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${isKids ? '#854d0e' : '#c69c72'}"/><stop offset="100%" stop-color="${isKids ? '#5c3309' : '#9c6f44'}"/></linearGradient>
+            <linearGradient id="pineDeep" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1b4834"/><stop offset="100%" stop-color="#0d281c"/></linearGradient>
+            <linearGradient id="pineMid" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2c694e"/><stop offset="100%" stop-color="#163b2a"/></linearGradient>
+            <linearGradient id="pineLight" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#418563"/><stop offset="100%" stop-color="#1e4d38"/></linearGradient>
+            <radialGradient id="redGlass" cx="35%" cy="30%" r="65%"><stop offset="0%" stop-color="#ef767a"/><stop offset="45%" stop-color="#9b2226"/><stop offset="100%" stop-color="#560c10"/></radialGradient>
+            <radialGradient id="goldGlass" cx="35%" cy="30%" r="65%"><stop offset="0%" stop-color="#fff3c4"/><stop offset="45%" stop-color="#d4a348"/><stop offset="100%" stop-color="#7f5516"/></radialGradient>
+            <radialGradient id="blueGlass" cx="35%" cy="30%" r="65%"><stop offset="0%" stop-color="#9cc0dc"/><stop offset="45%" stop-color="#2b4c7e"/><stop offset="100%" stop-color="#142642"/></radialGradient>
+            <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fff3b0" stop-opacity="0.95"/><stop offset="100%" stop-color="#f4a261" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect x="0" y="0" width="460" height="392" fill="url(#roomWall)"/>
+          <line x1="0" y1="365" x2="460" y2="365" stroke="${isKids ? '#334155' : '#d8ccb8'}" stroke-width="2"/>
+          <g>
+            <rect x="24" y="42" width="112" height="194" rx="4" fill="#fff" stroke="#d4c7b4" stroke-width="2"/>
+            <rect x="31" y="49" width="98" height="180" fill="url(#nightSky)"/>
+            <circle cx="54" cy="78" r="2" fill="#fff" opacity="0.8"/><circle cx="96" cy="96" r="1.6" fill="#fff" opacity="0.7"/>
+            <circle cx="72" cy="122" r="2.1" fill="#fff" opacity="0.8"/><circle cx="108" cy="72" r="1.5" fill="#fff" opacity="0.75"/>
+            <path d="M31 222 Q80 214 129 222 L129 229 L31 229 Z" fill="#f8fafc"/>
+            <line x1="80" y1="49" x2="80" y2="229" stroke="#fff" stroke-width="4"/><line x1="31" y1="138" x2="129" y2="138" stroke="#fff" stroke-width="5"/>
+            <rect x="18" y="234" width="124" height="8" rx="2" fill="#fff" stroke="#d4c7b4" stroke-width="1.5"/>
+          </g>
+          <rect x="0" y="392" width="460" height="108" fill="url(#woodFloor)"/>
+          <ellipse cx="242" cy="442" rx="166" ry="30" fill="#8b262a" opacity="0.92"/>
+          <ellipse cx="242" cy="442" rx="154" ry="24" fill="none" stroke="#e9c46a" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <ellipse cx="242" cy="436" rx="108" ry="15" fill="#1a120b" opacity="0.22"/>
+          <rect x="228" y="376" width="28" height="54" rx="4" fill="#5c3a21"/>
+          <path d="M210 434 L274 434 L264 418 L220 418 Z" fill="#b58338" stroke="#7c5620" stroke-width="1.5"/>
+          <g>
+            <path d="M242 54 C228 96 196 132 162 164 C180 162 190 160 198 158 C168 196 134 232 104 268 C126 266 142 262 154 258 C120 302 92 342 74 384 C118 394 176 400 242 400 C308 400 366 394 410 384 C392 342 364 302 330 258 C342 262 358 266 380 268 C350 232 316 196 286 158 C294 160 304 162 322 164 C288 132 256 96 242 54 Z" fill="url(#pineDeep)"/>
+            <path d="M242 270 C192 296 136 332 82 376 C108 386 136 382 154 374 C168 388 202 394 242 394 C282 394 316 388 330 374 C348 382 376 386 402 376 C348 332 292 296 242 270 Z" fill="url(#pineMid)"/>
+            <path d="M242 290 C200 318 164 344 126 376 C154 384 184 376 202 368 C218 380 266 380 282 368 C300 376 330 384 358 376 C320 344 284 318 242 290 Z" fill="url(#pineLight)" opacity="0.65"/>
+            <path d="M242 212 C196 242 148 274 104 316 C128 326 156 322 174 312 C192 326 218 332 242 332 C266 332 292 326 310 312 C328 322 356 326 380 316 C336 274 288 242 242 212 Z" fill="url(#pineMid)"/>
+            <path d="M242 228 C206 254 172 280 140 312 C164 320 190 314 210 306 C224 316 260 316 274 306 C294 314 320 320 344 312 C312 280 278 254 242 228 Z" fill="url(#pineLight)" opacity="0.65"/>
+            <path d="M242 158 C202 186 164 218 128 256 C150 264 176 260 194 252 C210 264 228 268 242 268 C256 268 274 264 290 252 C308 260 334 264 356 256 C320 218 282 186 242 158 Z" fill="url(#pineMid)"/>
+            <path d="M242 172 C212 196 184 222 160 250 C182 256 204 250 220 244 C232 252 252 252 264 244 C280 250 302 256 324 250 C300 222 272 196 242 172 Z" fill="url(#pineLight)" opacity="0.72"/>
+            <path d="M242 108 C210 134 180 162 154 196 C176 204 198 200 214 192 C226 202 258 202 270 192 C286 200 308 204 330 196 C304 162 274 134 242 108 Z" fill="url(#pineMid)"/>
+            <path d="M242 120 C218 142 198 164 182 190 C200 195 218 190 230 185 C238 190 246 190 254 185 C266 190 284 195 302 190 C286 164 266 142 242 120 Z" fill="url(#pineLight)" opacity="0.72"/>
+            <path d="M242 52 C224 82 204 110 184 140 C202 146 220 144 232 138 C238 143 246 143 252 138 C264 144 282 146 300 140 C280 110 260 82 242 52 Z" fill="url(#pineLight)"/>
+          </g>
+          <g id="svg-orn-stella" class="tree-orn ${cls('stella')}" onclick="inspectOrnament('stella')"><circle cx="242" cy="46" r="24" fill="url(#warmGlow)" opacity="0.8"/><polygon points="242,18 248,37 268,38 252,50 258,69 242,58 226,69 232,50 216,38 236,37" fill="url(#goldGlass)" stroke="#fff3c4" stroke-width="1.2"/></g>
+          <g id="svg-orn-ghirlanda" class="tree-orn ${cls('ghirlanda')}" onclick="inspectOrnament('ghirlanda')"><path d="M180 165 Q242 196 304 162" fill="none" stroke="#e9c46a" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="2 8"/><path d="M148 242 Q242 280 336 238" fill="none" stroke="#d4a348" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 9"/><path d="M114 328 Q242 368 370 322" fill="none" stroke="#e9c46a" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="2 10"/></g>
+          <g id="svg-orn-lucine" class="tree-orn ${cls('lucine')}" onclick="inspectOrnament('lucine')"><path d="M196 130 Q242 152 288 128 M168 188 Q242 218 316 184 M142 248 Q242 284 342 244 M116 312 Q242 354 368 308 M96 368 Q242 402 388 364" fill="none" stroke="#d4a348" stroke-width="1.3" opacity="0.65"/><circle cx="208" cy="136" r="4" fill="#fff3b0"/><circle cx="242" cy="142" r="4" fill="#ffd166"/><circle cx="276" cy="134" r="4" fill="#fff3b0"/><circle cx="182" cy="196" r="4.2" fill="#ffd166"/><circle cx="222" cy="204" r="4" fill="#fff3b0"/><circle cx="264" cy="202" r="4.2" fill="#ffd166"/><circle cx="304" cy="191" r="4" fill="#fff3b0"/><circle cx="158" cy="256" r="4.5" fill="#fff3b0"/><circle cx="206" cy="266" r="4.2" fill="#ffd166"/><circle cx="256" cy="266" r="4.5" fill="#fff3b0"/><circle cx="308" cy="256" r="4.2" fill="#ffd166"/><circle cx="136" cy="322" r="4.5" fill="#ffd166"/><circle cx="192" cy="334" r="4.5" fill="#fff3b0"/><circle cx="246" cy="336" r="4.5" fill="#ffd166"/><circle cx="302" cy="330" r="4.5" fill="#fff3b0"/><circle cx="352" cy="316" r="4.5" fill="#ffd166"/><circle cx="122" cy="374" r="4.5" fill="#fff3b0"/><circle cx="186" cy="384" r="4.5" fill="#ffd166"/><circle cx="298" cy="382" r="4.5" fill="#fff3b0"/><circle cx="362" cy="370" r="4.5" fill="#ffd166"/></g>
+          <g id="svg-orn-palline" class="tree-orn ${cls('palline')}" onclick="inspectOrnament('palline')"><rect x="206" y="158" width="6" height="4" rx="1" fill="#d4a348"/><circle cx="209" cy="172" r="11" fill="url(#redGlass)"/><ellipse cx="205" cy="168" rx="3" ry="2" fill="#fff" opacity="0.55" transform="rotate(-25 205 168)"/><rect x="278" y="164" width="6" height="4" rx="1" fill="#d4a348"/><circle cx="281" cy="178" r="11" fill="url(#goldGlass)"/><ellipse cx="277" cy="174" rx="3" ry="2" fill="#fff" opacity="0.6" transform="rotate(-25 277 174)"/><rect x="172" y="274" width="6" height="4" rx="1" fill="#d4a348"/><circle cx="175" cy="289" r="12" fill="url(#blueGlass)"/><ellipse cx="171" cy="285" rx="3.2" ry="2" fill="#fff" opacity="0.55" transform="rotate(-25 171 285)"/><rect x="308" y="282" width="6" height="4" rx="1" fill="#d4a348"/><circle cx="311" cy="297" r="12" fill="url(#redGlass)"/><ellipse cx="307" cy="293" rx="3.2" ry="2" fill="#fff" opacity="0.55" transform="rotate(-25 307 293)"/><rect x="239" y="340" width="6" height="4" rx="1" fill="#d4a348"/><circle cx="242" cy="355" r="12" fill="url(#goldGlass)"/><ellipse cx="238" cy="351" rx="3.2" ry="2" fill="#fff" opacity="0.6" transform="rotate(-25 238 351)"/></g>
+          <g id="svg-orn-fiocchi" class="tree-orn ${cls('fiocchi')}" onclick="inspectOrnament('fiocchi')"><g transform="translate(242, 224)"><path d="M0 0 C-14 -10 -18 8 -3 6 C-16 10 -12 20 0 9 C12 20 16 10 3 6 C18 8 14 -10 0 0 Z" fill="#9b2226" stroke="#660708" stroke-width="1"/><path d="M-2 7 L-7 22 M2 7 L7 22" stroke="#9b2226" stroke-width="3" stroke-linecap="round"/><circle cx="0" cy="4" r="3.2" fill="#d4a348"/></g><g transform="translate(192, 336) scale(0.9)"><path d="M0 0 C-14 -10 -18 8 -3 6 C-16 10 -12 20 0 9 C12 20 16 10 3 6 C18 8 14 -10 0 0 Z" fill="#9b2226" stroke="#660708" stroke-width="1"/><circle cx="0" cy="4" r="3.2" fill="#d4a348"/></g><g transform="translate(294, 336) scale(0.9)"><path d="M0 0 C-14 -10 -18 8 -3 6 C-16 10 -12 20 0 9 C12 20 16 10 3 6 C18 8 14 -10 0 0 Z" fill="#9b2226" stroke="#660708" stroke-width="1"/><circle cx="0" cy="4" r="3.2" fill="#d4a348"/></g></g>
+          <g id="svg-orn-vischio" class="tree-orn ${cls('vischio')}" onclick="inspectOrnament('vischio')"><ellipse cx="232" cy="112" rx="12" ry="6" fill="#52b788" stroke="#1b4332" stroke-width="1.2" transform="rotate(-22 232 112)"/><ellipse cx="252" cy="112" rx="12" ry="6" fill="#52b788" stroke="#1b4332" stroke-width="1.2" transform="rotate(22 252 112)"/><circle cx="239" cy="115" r="3.4" fill="#fff"/><circle cx="246" cy="116" r="3.4" fill="#fff"/><circle cx="242" cy="109" r="3.2" fill="#fff"/><path d="M236 102 Q242 98 248 102" fill="none" stroke="#9b2226" stroke-width="3" stroke-linecap="round"/></g>
+          <g id="svg-orn-campanella" class="tree-orn ${cls('campanella')}" onclick="inspectOrnament('campanella')"><path d="M276 242 C276 229 294 229 294 242 L299 258 L271 258 Z" fill="url(#goldGlass)" stroke="#7f5516" stroke-width="1.2"/><circle cx="285" cy="260" r="3.5" fill="#9b2226"/><path d="M278 234 L292 234" stroke="#9b2226" stroke-width="3" stroke-linecap="round"/></g>
+          <g id="svg-orn-pigna" class="tree-orn ${cls('pigna')}" onclick="inspectOrnament('pigna')"><g transform="translate(212, 232)"><ellipse cx="0" cy="10" rx="10" ry="14" fill="#8c5a2b" stroke="#5c3a21" stroke-width="1.2"/><path d="M-8 6 Q0 12 8 6 M-9 13 Q0 19 9 13 M-6 0 Q0 5 6 0" fill="none" stroke="#e9c46a" stroke-width="1.4"/></g><g transform="translate(274, 240)"><ellipse cx="0" cy="10" rx="10" ry="14" fill="#8c5a2b" stroke="#5c3a21" stroke-width="1.2"/><path d="M-8 6 Q0 12 8 6 M-9 13 Q0 19 9 13 M-6 0 Q0 5 6 0" fill="none" stroke="#e9c46a" stroke-width="1.4"/></g></g>
+          <g id="svg-orn-spumante" class="tree-orn ${cls('spumante')}" onclick="inspectOrnament('spumante')"><rect x="352" y="382" width="22" height="58" rx="6" fill="#1b4332" stroke="#0f291e" stroke-width="1.2"/><rect x="358" y="358" width="10" height="26" fill="#1b4332"/><rect x="358" y="356" width="10" height="10" rx="1.5" fill="#d4a348"/><rect x="354" y="400" width="18" height="18" rx="1.5" fill="#faf6ef" stroke="#d4a348" stroke-width="0.8"/><line x1="357" y1="408" x2="369" y2="408" stroke="#9b2226" stroke-width="1.5"/></g>
+          <g id="svg-orn-regali" class="tree-orn ${cls('regali')}" onclick="inspectOrnament('regali')"><rect x="116" y="392" width="66" height="48" rx="4" fill="#9b2226" stroke="#660708" stroke-width="1.2"/><rect x="114" y="388" width="70" height="10" rx="2" fill="#b02a2e" stroke="#660708" stroke-width="1"/><rect x="144" y="388" width="10" height="52" fill="#e9c46a"/><rect x="116" y="411" width="66" height="9" fill="#e9c46a"/><rect x="336" y="400" width="52" height="40" rx="4" fill="#2b4c7e" stroke="#142642" stroke-width="1.2"/><rect x="358" y="400" width="8" height="40" fill="#e9c46a"/><rect x="336" y="416" width="52" height="8" fill="#e9c46a"/></g>
+          <g id="svg-orn-presepe" class="tree-orn ${cls('presepe')}" onclick="inspectOrnament('presepe')"><polygon points="292,386 256,414 328,414" fill="#8c5a2b" stroke="#5c3a21" stroke-width="1.4"/><rect x="264" y="414" width="56" height="28" fill="#f7efe2" stroke="#8c5a2b" stroke-width="1.4"/><circle cx="280" cy="427" r="4.5" fill="#2b4c7e"/><circle cx="304" cy="427" r="4.5" fill="#9b2226"/><circle cx="292" cy="432" r="3.8" fill="#d4a348"/></g>
+          ${prankLayer}
+        </svg>
+      `;
+    }
+
+    function kidHint(st){
+ const names=["la scarpa","la cipolla","i calzini","i broccoli","la lisca","il sacco"];
+ const n=LEVELS.kids.pranks.findIndex(p=>!st.removedPranks.has(p.id));
+ return n<0?"Ora decoriamo l’albero!":"Dove sono ".replace("Dove sono ",n===2||n===3?"Dove sono ":"Dov’è ")+names[n]+"? Un clic e via!";
+}
+function mountTreeTab(box) {
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      const isKids = currentLevel === 'kids';
+      const locked = !arePranksCleared();
+
+      const rem = isKids ? (lvl.pranks.length - st.removedPranks.size) : 0;
+      const prankBar = isKids ? `
+        <div id="kids-lock-banner" class="lock-banner ${locked ? '' : 'hidden'}">
+          <span id="kid-help">${kidHint(st)}</span> · <span id="prank-left">${rem}</span>/6
+        </div>
+      ` : '';
+
+      box.innerHTML = `
+        <div class="surface">
+          <div class="sec-head">
+            <div>
+              <h2 class="sec-title">${isKids ? "L’albero del Grinch" : "Prepariamo l'Albero di Natale"}</h2>
+              <p class="sec-sub">${lvl.treeIntro}</p>
+            </div>
+            <div style="display:flex; gap:8px; align-items:center;">
+              <span id="tree-count-badge" class="tag">${currentLevel==='kids'?'Decorazioni':'Addobbi'}: ${st.placedTree.size} / ${lvl.treeItems.length}</span>
+              <button id="btn-all-tree" class="back-pill" onclick="decorateAllTree()">${currentLevel==='kids'?"Tutto":"Metti tutto"}</button>
+              <button class="back-pill" onclick="resetTree()">${currentLevel==='kids'?"Da capo":"Pulisci"}</button>
+            </div>
+          </div>
+
+          <div class="tree-layout">
+            <div class="tree-stage ${isKids ? 'kids-bg' : ''}">
+              ${buildRealisticTreeSVG(isKids, st)}
+            </div>
+
+            <div>
+              ${prankBar}
+              <div class="orn-grid">
+                ${lvl.treeItems.map(item => {
+                  const on = st.placedTree.has(item.id);
+                  return `
+                    <button id="orn-btn-${item.id}" class="orn-btn ${on ? 'active' : ''} ${locked ? 'locked' : ''}" onclick="toggleOrnament('${item.id}')">
+                      <span>${item.name}</span>
+                      <span class="orn-dot">${on ? '✓' : '+'}</span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+              <div id="orn-info-box" class="info-panel"></div>
+            </div>
+          </div>
+        </div>
+      `;
+      updateOrnamentInfoBox(st.selectedOrn);
+    }
+
+    function updateOrnamentInfoBox(id) {
+      const box = document.getElementById('orn-info-box');
+      if (!box) return;
+      const item = LEVELS[currentLevel].treeItems.find(x => x.id === id);
+      if (!item) {
+        if (currentLevel === 'kids') {
+          box.classList.toggle('hidden',!arePranksCleared());
+          box.textContent="Ora decoriamo l’albero! Un clic sulla stella e… eccola!";
+          return;
+        }
+        box.classList.remove('hidden');
+        box.innerHTML = `
+          <div style="font:700 18px Georgia,serif; margin-bottom:4px;">Scegli un addobbo</div>
+          <p style="margin:0; font-size:15px; color:var(--muted);">Clicca una delle 8 decorazioni qui sopra per metterla o toglierla dall'albero, leggere un esempio e rispondere a una domanda.</p>
+        `;
+        return;
+      }
+      box.classList.remove('hidden');
+      box.innerHTML = `
+        <div style="font:800 20px Georgia,serif; color:var(--pine); margin-bottom:4px;">${item.name}</div>
+        <p style="margin:0; font-size:15px; color:#2b2520;">${item.note}</p>
+        <p style="margin:6px 0 0; font-style:italic; font-size:14.5px; color:var(--muted);">${item.ex}</p>
+        <div class="speak-callout" style="margin-top:12px;">
+          <span class="callout-label">${currentLevel==='kids'?"E tu?":"Parliamone"}</span>
+          <div style="font-weight:700; font-size:15px;">${item.q}</div>
+        </div>
+      `;
+    }
+
+    function toggleOrnament(id) {
+      if (!arePranksCleared()) {
+        const banner = document.getElementById('kids-lock-banner');
+        if (banner) { banner.style.animation = 'shake 0.3s ease'; setTimeout(() => banner.style.animation = '', 320); }
+        return;
+      }
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      const isNowOn = !st.placedTree.has(id);
+      if (isNowOn) st.placedTree.add(id); else st.placedTree.delete(id);
+      st.selectedOrn = id;
+
+      const svgEl = document.getElementById('svg-orn-' + id);
+      if (svgEl) { svgEl.classList.toggle('on', isNowOn); svgEl.classList.toggle('off', !isNowOn); }
+      const btn = document.getElementById('orn-btn-' + id);
+      if (btn) {
+        btn.classList.toggle('active', isNowOn);
+        const d = btn.querySelector('.orn-dot');
+        if (d) d.textContent = isNowOn ? '✓' : '+';
+      }
+      const badge = document.getElementById('tree-count-badge');
+      if (badge) badge.textContent = `${currentLevel==='kids'?'Decorazioni':'Addobbi'}: ${st.placedTree.size} / ${lvl.treeItems.length}`;
+      updateOrnamentInfoBox(id);
+    }
+
+    function inspectOrnament(id) {
+      getState(currentLevel).selectedOrn = id;
+      updateOrnamentInfoBox(id);
+    }
+
+    function removePrank(id) {
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      if (st.removedPranks.has(id)) return;
+      st.removedPranks.add(id);
+      const svgEl = document.getElementById('prank-' + id);
+      if (svgEl) svgEl.classList.add('removed');
+      const pl = document.getElementById('prank-left');
+      document.getElementById("kid-help").textContent=kidHint(st); if (pl) pl.textContent = Math.max(0, lvl.pranks.length - st.removedPranks.size);
+
+      if (arePranksCleared()) {
+        const banner = document.getElementById('kids-lock-banner');
+        if (banner) banner.classList.add('hidden'); updateOrnamentInfoBox(null);
+        document.querySelectorAll('.orn-btn.locked').forEach(b => b.classList.remove('locked'));
+      }
+
+      const p = lvl.pranks.find(x => x.id === id);
+      if (p) showGrinchModal(p.shout, p.line + (arePranksCleared()?" Ora decoriamo l’albero!":""));
+    }
+
+    function decorateAllTree() {
+      if (!arePranksCleared()) {
+        const banner = document.getElementById('kids-lock-banner');
+        if (banner) { banner.style.animation = 'shake 0.3s ease'; setTimeout(() => banner.style.animation = '', 320); }
+        return;
+      }
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      lvl.treeItems.forEach(item => {
+        st.placedTree.add(item.id);
+        const svgEl = document.getElementById('svg-orn-' + item.id);
+        if (svgEl) { svgEl.classList.add('on'); svgEl.classList.remove('off'); }
+        const btn = document.getElementById('orn-btn-' + item.id);
+        if (btn) { btn.classList.add('active'); const d = btn.querySelector('.orn-dot'); if (d) d.textContent = '✓'; }
+      });
+      const badge = document.getElementById('tree-count-badge');
+      if (badge) badge.textContent = `${currentLevel==='kids'?'Decorazioni':'Addobbi'}: ${lvl.treeItems.length} / ${lvl.treeItems.length}`;
+      st.selectedOrn = lvl.treeItems[0].id;
+      updateOrnamentInfoBox(st.selectedOrn);
+    }
+
+    function resetTree() {
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      st.placedTree.clear(); st.removedPranks.clear(); st.selectedOrn = null;
+      lvl.treeItems.forEach(item => {
+        const svgEl = document.getElementById('svg-orn-' + item.id);
+        if (svgEl) { svgEl.classList.remove('on'); svgEl.classList.add('off'); }
+        const btn = document.getElementById('orn-btn-' + item.id);
+        if (btn) {
+          btn.classList.remove('active');
+          if (currentLevel === 'kids') btn.classList.add('locked');
+          const d = btn.querySelector('.orn-dot'); if (d) d.textContent = '+';
+        }
+      });
+      if (lvl.pranks) {
+        lvl.pranks.forEach(p => {
+          const svgEl = document.getElementById('prank-' + p.id);
+          if (svgEl) svgEl.classList.remove('removed');
+          const chip = document.getElementById('pchip-' + p.id);
+          if (chip) { chip.style.textDecoration = 'none'; chip.style.opacity = '1'; }
+        });
+        const pl = document.getElementById('prank-left');
+        document.getElementById("kid-help").textContent=kidHint(st); if (pl) pl.textContent = lvl.pranks.length;
+        const banner = document.getElementById('kids-lock-banner');
+        if (banner) banner.classList.remove('hidden');
+      }
+      const badge = document.getElementById('tree-count-badge');
+      if (badge) badge.textContent = `Addobbi: 0 / ${lvl.treeItems.length}`;
+      updateOrnamentInfoBox(null);
+    }
+
+    // =========================================================================
+    // TAB 2: TRADIZIONI
+    // =========================================================================
+    function mountTradizioniTab(box) {
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      box.innerHTML = `
+        <div class="surface">
+          <div class="sec-head">
+            <div>
+              <h2 class="sec-title">${currentLevel === 'kids' ? 'Le storie del Grinch' : 'Tradizioni delle Feste'}</h2>
+              ${currentLevel === 'kids' ? '<p class="sec-sub">Il Grinch ha cambiato le parole! Rosso? Un clic e cambia! Verde? Un clic e… la traduzione!</p>' : ''}
+            </div>
+          </div>
+
+          <div class="sub-pills" id="trad-pills">
+            ${lvl.stories.map((s, i) => `
+              <button class="sub-pill ${st.tradSub === i ? 'active' : ''}" onclick="switchTradSub(${i})">${s.pill}</button>
+            `).join('')}
+            <button class="sub-pill ${st.tradSub === 5 ? 'active' : ''}" onclick="switchTradSub(5)">6. Vero o Falso</button>
+          </div>
+
+          <div id="trad-stage"></div>
+        </div>
+      `;
+      updateTradStage();
+    }
+
+    function switchTradSub(idx) {
+      getState(currentLevel).tradSub = idx;
+      document.querySelectorAll('#trad-pills .sub-pill').forEach((b, i) => {
+        b.classList.toggle('active', i === idx);
+      });
+      updateTradStage();
+    }
+
+    function updateTradStage() {
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      const stage = document.getElementById('trad-stage');
+      const badge = document.getElementById('trad-badge');
+      if (!stage) return;
+
+      if (st.tradSub === 5) {
+        if (badge) badge.textContent = `Corrette: ${st.vfSolved.size} / ${lvl.vf.length}`;
+        stage.innerHTML = `
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+            <h3 class="story-heading" style="margin:0;">Vero o Falso?</h3>
+            <button class="back-pill" onclick="resetVF()">${currentLevel==='kids'?"Da capo":"Ricomincia"}</button>
+          </div>
+          <div style="display:grid; gap:10px;">
+            ${lvl.vf.map((item, i) => {
+              const done = st.vfSolved.has(i);
+              return `
+                <div class="vf-row">
+                  <div style="flex:1; min-width:210px;">
+                    <div style="font-weight:650; font-size:15.5px;"><strong style="color:var(--pink);">${i + 1}.</strong> ${item.s}</div>
+                    <div id="vf-msg-${i}" style="font-size:13.5px; font-weight:700; margin-top:4px; color:${done ? 'var(--green)' : 'var(--red)'};">${done ? item.note : ''}</div>
+                  </div>
+                  <div style="display:flex; gap:8px; flex-shrink:0;">
+                    <button id="vf-t-${i}" class="vf-btn ${done && item.ans ? 'ok' : ''}" ${done ? 'disabled' : ''} onclick="checkVF(${i}, true, this)">Vero</button>
+                    <button id="vf-f-${i}" class="vf-btn ${done && !item.ans ? 'ok' : ''}" ${done ? 'disabled' : ''} onclick="checkVF(${i}, false, this)">Falso</button>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `;
+        return;
+      }
+
+      const ch = lvl.stories[st.tradSub];
+      
+      stage.innerHTML = `
+        <h3 class="story-heading">${ch.title}</h3>
+        <div class="story-body">
+          ${ch.paragraphs.map(p => `<p>${p}</p>`).join('')}
+        </div>
+        <div class="speak-callout">
+          <span class="callout-label">${currentLevel==='kids'?"E tu?":"Parliamone"}</span>
+          <div style="font-weight:700; font-size:16px;">${ch.q}</div>
+        </div>
+        <div style="display:flex; justify-content:space-between; gap:10px; margin-top:20px;">
+          <button class="btn" onclick="switchTradSub(${Math.max(0, st.tradSub - 1)})" ${st.tradSub === 0 ? 'disabled' : ''}>Indietro</button>
+          <button class="btn primary" onclick="switchTradSub(${st.tradSub + 1})">${st.tradSub === 4 ? (currentLevel==='kids'?'Vero o falso?':'Vai a Vero o Falso') : 'Prossima storia'}</button>
+        </div>
+      `;
+      if (currentLevel === 'kids') {
+        stage.querySelectorAll('.grinch-word').forEach(el => {
+          if (st.fixedGrinchWords.has(el.dataset.gwid)) {
+            el.textContent = el.dataset.right;
+            el.classList.add('fixed'); el.style.color='#175e46'; el.style.cursor='pointer';
+          }
+        });
+      }
+    }
+
+    function fixGrinchWord(el) {
+      const id = el.dataset.gwid;
+      const st = getState(currentLevel);
+      if (st.fixedGrinchWords.has(id)) {openVocab("fix"+id);return;}
+      st.fixedGrinchWords.add(id);
+      el.textContent = el.dataset.right;
+      el.classList.add('fixed'); el.style.color='#175e46'; el.style.cursor='pointer';
+    }
+
+    function checkVF(i, choice, btn) {
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      const item = lvl.vf[i];
+      const msg = document.getElementById('vf-msg-' + i);
+      if (choice === item.ans) {
+        st.vfSolved.add(i);
+        btn.classList.add('ok');
+        document.getElementById('vf-t-' + i).disabled = true;
+        document.getElementById('vf-f-' + i).disabled = true;
+        if (msg) { msg.style.color = 'var(--green)'; msg.textContent = item.note; }
+        const badge = document.getElementById('trad-badge');
+        if (badge) badge.textContent = `Corrette: ${st.vfSolved.size} / ${lvl.vf.length}`;
+      } else {
+        btn.classList.add('wrong');
+        setTimeout(() => btn.classList.remove('wrong'), 300);
+        if (msg) { msg.style.color = 'var(--red)'; msg.textContent = (currentLevel==='kids'?'No… ancora una volta?':'Riprova! Controlla le storie.'); }
+      }
+    }
+
+    function resetVF() {
+      getState(currentLevel).vfSolved.clear();
+      updateTradStage();
+    }
+
+    // =========================================================================
+    // TAB 3: DOLCI & FESTE
+    // =========================================================================
+    function mountDolciFesteTab(box) {
+      const lvl = LEVELS[currentLevel];
+      const isB1 = currentLevel === 'b1b2';
+
+      box.innerHTML = `
+        <div class="surface">
+          <div class="sec-head">
+            <div>
+              <span class="callout-label" style="color:var(--pink);">${currentLevel==='kids'?"Un gioco":"Test della personalità"}</span>
+              <h2 class="sec-title">${currentLevel==='kids'?"Quale dolce ti piace?":"Dimmi quale dolce scegli e ti dirò chi sei!"}</h2>
+              <p class="sec-sub">${currentLevel==='kids'?"Un clic sul tuo dolce e… sorpresa!":"In Italia scegliere tra Panettone e Pandoro non è solo una questione di gusto: rivela davvero il tuo carattere."}</p>
+            </div>
+          </div>
+
+          <div class="sweet-grid">
+            <div class="sweet-card panettone">
+              <div style="display:grid; gap:12px;">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <div>
+                    <div style="font-size:12px; font-weight:800; color:var(--pink); text-transform:uppercase; letter-spacing:0.06em;">Milano</div>
+                    <h3 style="font:800 26px Georgia,serif; margin:2px 0 0;">Il panettone</h3>
+                  </div>
+                  <svg viewBox="0 0 90 84" width="72" height="68" aria-hidden="true">
+                    <path d="M22 44 L27 74 Q45 80 63 74 L68 44 Z" fill="#8c5a2b"/>
+                    <path d="M19 45 C16 14 74 14 71 45 Z" fill="#d9913b"/>
+                    <circle cx="34" cy="34" r="3" fill="#5a2a5d"/><circle cx="54" cy="31" r="3" fill="#5a2a5d"/>
+                    <rect x="42" y="34" width="6" height="4.5" rx="1" fill="#e07a24"/><rect x="52" y="38" width="5.5" height="4" rx="1" fill="#4f9d69"/>
+                  </svg>
+                </div>
+                <p class="sweet-story">${lvl.sweets.panettoneStory}</p>
+              </div>
+              <button class="btn pink" style="width:100%;" onclick="voteSweet('Panettone')">${currentLevel==='kids'?"Voglio il panettone!":"Scelgo #TeamPanettone"}</button>
+            </div>
+
+            <div class="sweet-card pandoro">
+              <div style="display:grid; gap:12px;">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <div>
+                    <div style="font-size:12px; font-weight:800; color:#a16207; text-transform:uppercase; letter-spacing:0.06em;">Verona</div>
+                    <h3 style="font:800 26px Georgia,serif; margin:2px 0 0;">Il pandoro</h3>
+                  </div>
+                  <svg viewBox="0 0 96 86" width="74" height="68" aria-hidden="true">
+                    <path d="M34 18 L62 18 L76 74 Q48 80 20 74 Z" fill="#e5a93c" stroke="#b37819" stroke-width="1.4" stroke-linejoin="round"/>
+                    <path d="M40 18 L31 75 M48 18 L48 77 M56 18 L65 75" stroke="#c6861e" stroke-width="1.6" stroke-linecap="round"/>
+                    <ellipse cx="48" cy="18" rx="14" ry="4" fill="#f6d58e" stroke="#b37819" stroke-width="1"/>
+                    <path d="M33 21 Q38 14 48 14 Q58 14 63 21 L66 32 Q58 27 53 33 Q48 26 42 33 Q37 27 30 32 Z" fill="#ffffff" opacity="0.95"/>
+                    <circle cx="38" cy="40" r="1.4" fill="#fff"/><circle cx="48" cy="44" r="1.5" fill="#fff"/><circle cx="58" cy="39" r="1.4" fill="#fff"/>
+                    <circle cx="43" cy="52" r="1.2" fill="#fff" opacity="0.85"/><circle cx="54" cy="50" r="1.2" fill="#fff" opacity="0.85"/>
+                  </svg>
+                </div>
+                <p class="sweet-story">${lvl.sweets.pandoroStory}</p>
+              </div>
+              <button class="btn gold" style="width:100%;" onclick="voteSweet('Pandoro')">${currentLevel==='kids'?"Voglio il pandoro!":"Scelgo #TeamPandoro"}</button>
+            </div>
+          </div>
+
+          <div id="sweet-profile-slot"></div>
+
+          <div class="divider-head">
+            <div class="sec-head">
+              <div>
+                <h3 class="sec-title">${isB1 ? 'Quanto ricordi i modi di dire delle feste?' : (currentLevel === 'kids' ? 'Che cosa facciamo quel giorno?' : 'Vediamo quanto ricordi le feste italiane!')}</h3>
+                <p class="sec-sub">${currentLevel==='kids'?"Prima la data a sinistra. Poi la frase a destra.":"Scegli una voce a sinistra, poi tocca la descrizione corrispondente a destra."}</p>
+              </div>
+              <div style="display:flex; gap:8px; align-items:center;">
+                <span id="match-count" class="tag"></span>
+                <button class="back-pill" onclick="resetMatch()">${currentLevel==='kids'?"Da capo":"Ricomincia"}</button>
+              </div>
+            </div>
+
+            <div id="match-board" class="match-grid"></div>
+            <div id="match-fb" style="margin-top:10px; font-weight:700; font-size:15px; min-height:22px;"></div>
+          </div>
+        </div>
+      `;
+      updateSweetProfile();
+      updateMatchBoard();
+    }
+
+    function voteSweet(team) {
+      getState(currentLevel).sweetVote = team;
+      updateSweetProfile();
+    }
+
+    function updateSweetProfile() {
+      const slot = document.getElementById('sweet-profile-slot');
+      if (!slot) return;
+      const st = getState(currentLevel);
+      if (!st.sweetVote) { slot.innerHTML = ''; return; }
+      const p = LEVELS[currentLevel].sweets.profiles[st.sweetVote];
+      slot.innerHTML = `
+        <div class="profile-reveal">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <strong style="font:800 22px Georgia,serif; color:var(--pine);">${p.title}</strong>
+            <span class="tag">${p.badge}</span>
+          </div>
+          <p style="margin:0; font-size:16px; color:#2b2520;">${p.text}</p>
+          <div style="display:flex; flex-wrap:wrap; gap:6px;">${p.traits.map(t => `<span class="tag">${t}</span>`).join('')}</div>
+          <div class="speak-callout" style="margin-top:6px;">
+            <span class="callout-label">Domanda per te</span>
+            <div style="font-weight:700; font-size:15.5px;">${p.prompt}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function updateMatchBoard() {
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      const board = document.getElementById('match-board');
+      const cnt = document.getElementById('match-count');
+      const fb = document.getElementById('match-fb');
+      if (!board) return;
+      if (cnt) cnt.textContent = `Coppie: ${st.matched.size} / ${lvl.matches.length}`;
+      if (fb) { fb.style.color = 'var(--green)'; fb.textContent = st.matchFb; }
+
+      board.innerHTML = `
+        <div class="match-col">
+          ${lvl.matches.map(p => `
+            <button class="match-item left ${st.matched.has(p.id) ? 'matched' : ''} ${st.matchLeft === p.id ? 'selected' : ''}"
+              ${st.matched.has(p.id) ? 'disabled' : ''} onclick="pickMatchLeft('${p.id}')">${p.left}</button>
+          `).join('')}
+        </div>
+        <div class="match-col">
+          ${st.matchRightOrder.map(p => `
+            <button id="mr-${p.id}" class="match-item ${st.matched.has(p.id) ? 'matched' : ''}"
+              ${st.matched.has(p.id) ? 'disabled' : ''} onclick="pickMatchRight('${p.id}')">${p.right}</button>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function pickMatchLeft(id) {
+      const st = getState(currentLevel);
+      if (st.matched.has(id)) return;
+      st.matchLeft = id; st.matchFb = '';
+      updateMatchBoard();
+    }
+
+    function pickMatchRight(id) {
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      if (st.matched.has(id)) return;
+      const fb = document.getElementById('match-fb');
+      if (!st.matchLeft) {
+        if (fb) { fb.style.color = '#9a6700'; fb.textContent = (currentLevel==='kids'?'Prima la data!':'Prima scegli un elemento nella colonna di sinistra.'); }
+        return;
+      }
+      if (st.matchLeft === id) {
+        st.matched.add(id); st.matchLeft = null;
+        st.matchFb = st.matched.size === lvl.matches.length ? (currentLevel==='kids'?'Hai trovato tutte le coppie!':'Ottimo lavoro! Hai abbinato tutte le coppie.') : 'Esatto!';
+        updateMatchBoard();
+      } else {
+        const btn = document.getElementById('mr-' + id);
+        if (btn) { btn.classList.add('wrong'); setTimeout(() => btn.classList.remove('wrong'), 300); }
+        if (fb) { fb.style.color = 'var(--red)'; fb.textContent = (currentLevel==='kids'?'No… un’altra risposta?':'Non corrisponde, riprova.'); }
+      }
+    }
+
+    function resetMatch() {
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      st.matched.clear(); st.matchLeft = null; st.matchFb = '';
+      st.matchRightOrder = [...lvl.matches].sort(() => Math.random() - 0.5);
+      updateMatchBoard();
+    }
+
+    // =========================================================================
+    // TAB 4: IL QUIZ
+    // =========================================================================
+    function mountQuizTab(box) {
+      box.innerHTML = `<div class="surface" id="quiz-card"></div>`;
+      updateQuizCard();
+    }
+
+    function updateQuizCard() {
+      const card = document.getElementById('quiz-card');
+      if (!card) return;
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      const isKids = currentLevel === 'kids';
+
+      if (st.quizDone) {
+        const msg = isKids ? (st.quizScore===lvl.quiz.length ? "Il Grinch ama il Natale!" : st.quizScore>=7 ? "Il Grinch sorride!" : "Il Grinch ha ancora freddo!") : st.quizScore>=8 ? "Ottimo risultato!" : "Buon allenamento!";
+        card.innerHTML = `
+          <div style="text-align:center; padding:36px 12px; display:grid; gap:14px; justify-items:center;">
+            <h2 class="sec-title" style="font-size:32px; color:var(--pink);">${msg}</h2>
+            <p style="font-size:20px; font-weight:700; margin:0; color:var(--pine);">Risposte giuste: ${st.quizScore} / ${lvl.quiz.length}</p>
+            <div style="display:flex; gap:12px; margin-top:10px; flex-wrap:wrap; justify-content:center;">
+              <button class="btn" onclick="restartQuiz()">${currentLevel==='kids'?"Ancora!":"Rigioca il Quiz"}</button>
+              <button class="btn primary" onclick="openTab('tribunale')">${currentLevel==='kids'?"E tu?":"Vai al Tribunale"}</button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const item = lvl.quiz[st.quizIdx];
+      const pct = Math.round(((st.quizIdx + 1) / lvl.quiz.length) * 100);
+      const heartPct = Math.round((st.quizScore / lvl.quiz.length) * 100);
+      const heartColor = heartPct >= 70 ? '#dc2626' : (heartPct >= 40 ? '#f59e0b' : '#38bdf8');
+      const heartScale = (0.45 + (st.quizScore / lvl.quiz.length) * 0.55).toFixed(2);
+
+      const kidsHeart = isKids ? `
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; background:#0f172a; color:#fff; border-radius:18px; padding:12px 18px; margin-bottom:16px;">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <svg viewBox="0 0 100 100" width="42" height="42">
+              <g style="transform:scale(${heartScale}); transform-origin:50px 50px; transition:transform 0.35s ease;">
+                <path d="M50 86 C50 86 12 60 12 34 C12 20 22 12 35 12 C42 12 48 16 50 22 C52 16 58 12 65 12 C78 12 88 20 88 34 C88 60 50 86 50 86 Z" fill="${heartColor}" stroke="#fff" stroke-width="4"/>
+              </g>
+            </svg>
+            <div>
+              <div style="font-size:11px; text-transform:uppercase; color:#fde047; font-weight:800;">Cuore del Grinch</div>
+              <div style="font-size:14px; color:#e2e8f0;">${heartPct >= 60 ? '«Oh no! Mi piace il Natale!»' : '«Brrr! Ho freddo!»'}</div>
+            </div>
+          </div>
+          <div style="font-size:22px; font-weight:800; color:#fde047;">${heartPct}%</div>
+        </div>
+      ` : '';
+
+      card.innerHTML = `
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Il Quiz delle Feste</h2>
+            <p class="sec-sub">${currentLevel==='kids'?"Ogni risposta giusta scalda il cuore del Grinch!":"Metti alla prova quello che hai scoperto sulle tradizioni italiane."}</p>
+          </div>
+          <span class="tag">Domanda ${st.quizIdx + 1} / ${lvl.quiz.length}</span>
+        </div>
+
+        <div class="progress-track"><div class="progress-fill" style="width:${pct}%;"></div></div>
+        ${kidsHeart}
+
+        <div class="hero-question">
+          <span class="q-kicker">${item.cat}</span>
+          <h3 class="q-text">${item.q}</h3>
+        </div>
+
+        <div class="quiz-opts" id="q-opts">
+          ${item.opts.map((o, i) => `<button class="quiz-opt" onclick="answerQuiz(${i}, this)">${o}</button>`).join('')}
+        </div>
+
+        <div aria-live="polite" id="q-feedback" class="speak-callout hidden" style="margin-top:16px;">
+          <div id="q-verdict" style="font-weight:800; font-size:16px;"></div>
+          <p id="q-fact" style="margin:4px 0 0; font-size:15px; color:#2b2520;"></p>
+        </div>
+
+        <div style="display:flex; justify-content:flex-end; margin-top:18px;">
+          <button id="q-next" class="btn primary hidden" onclick="nextQuiz()">${st.quizIdx === lvl.quiz.length - 1 ? (currentLevel==='kids'?'Risultato':'Vedi il risultato') : 'Prossima domanda'}</button>
+        </div>
+      `;
+      if(st.quizAnswered) showQuizAnswer(st.quizChoice);
+    }
+
+    function answerQuiz(i, btn) {
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      if (st.quizAnswered) return;
+      st.quizAnswered = true;
+      st.quizChoice=i;
+      if (i===lvl.quiz[st.quizIdx].ans) st.quizScore++;
+      updateQuizCard();
+    }
+    function showQuizAnswer(i) {
+      const st=getState(currentLevel), lvl=LEVELS[currentLevel];
+      const btn=document.querySelectorAll('#q-opts .quiz-opt')[i];
+      const item = lvl.quiz[st.quizIdx];
+
+      document.querySelectorAll('#q-opts .quiz-opt').forEach((b, idx) => {
+        b.disabled = true;
+        if (idx === item.ans) b.classList.add('ok');
+      });
+
+      const fb = document.getElementById('q-feedback');
+      const v = document.getElementById('q-verdict');
+      if (i === item.ans) {
+        v.style.color = 'var(--green)'; v.textContent = 'Esatto!';
+      } else {
+        btn.classList.add('no'); v.style.color = 'var(--red)'; v.textContent = 'La risposta corretta è: '+item.opts[item.ans]+'';
+      }
+      document.getElementById('q-fact').textContent = item.fact;
+      fb.classList.remove('hidden');
+      document.getElementById('q-next').classList.remove('hidden');
+    }
+
+    function nextQuiz() {
+      const lvl = LEVELS[currentLevel];
+      const st = getState(currentLevel);
+      if(!st.quizAnswered || st.quizDone)return; st.quizChoice=null; st.quizAnswered = false; st.quizIdx++;
+      if (st.quizIdx >= lvl.quiz.length) st.quizDone = true;
+      updateQuizCard();
+    }
+
+    function restartQuiz() {
+      const st = getState(currentLevel);
+      st.quizChoice=null; st.quizIdx = 0; st.quizScore = 0; st.quizAnswered = false; st.quizDone = false;
+      updateQuizCard();
+    }
+
+    // =========================================================================
+    // TAB 5: IL TRIBUNALE (6 DILEMMAS FOR EVERY LEVEL)
+    // =========================================================================
+    function mountTribunaleTab(box) {
+      const t = LEVELS[currentLevel].tribunale;
+      box.innerHTML = `
+        <div class="surface">
+          <div class="sec-head">
+            <div>
+              <h2 class="sec-title">${t.title}</h2>
+              <p class="sec-sub">${t.sub}</p>
+            </div>
+            <span id="dil-count" class="tag"></span>
+          </div>
+          <div id="dil-stage"></div>
+          <div style="display:flex; justify-content:space-between; margin-top:22px;">
+            <button id="dil-prev" class="btn" onclick="stepDilemma(-1)">${currentLevel==='kids'?"Indietro":"Precedente"}</button>
+            <button id="dil-next" class="btn primary" onclick="stepDilemma(1)">${currentLevel==='kids'?"Avanti":"Prossimo dilemma"}</button>
+          </div>
+        </div>
+      `;
+      updateDilemmaStage();
+    }
+
+    function updateDilemmaStage() {
+      const t = LEVELS[currentLevel].tribunale;
+      const st = getState(currentLevel);
+      const d = t.dilemmas[st.dilIdx];
+      const chosen = st.dilChoices[st.dilIdx];
+      const stage = document.getElementById('dil-stage');
+      if (!stage) return;
+
+      document.getElementById('dil-count').textContent = `${currentLevel==="kids"?"Gioco":"Dilemma"} ${st.dilIdx + 1} / ${t.dilemmas.length}`;
+      document.getElementById('dil-prev').disabled = st.dilIdx === 0;
+      document.getElementById('dil-next').disabled = st.dilIdx === t.dilemmas.length - 1;
+
+      stage.innerHTML = `
+        <div class="hero-question tribunale-q">
+          <span class="q-kicker">${currentLevel==='kids'?"Gioco":"Caso n."} ${st.dilIdx + 1}</span>
+          <h3 class="q-text">${d.q}</h3>
+        </div>
+        <div class="dilemma-opts">
+          ${d.opts.map((o, i) => `
+            <button class="dil-opt ${chosen === i ? 'picked' : ''}" onclick="pickDilemma(${i})">${o}</button>
+          `).join('')}
+        </div>
+        ${chosen !== undefined ? `
+          <div class="speak-callout">
+            <span class="callout-label">${currentLevel==='kids'?"E tu?":"Approfondiamo"}</span>
+            <div style="font-weight:700; font-size:16px;">${d.follow}</div>
+          </div>
+        ` : ''}
+      `;
+    }
+
+    function pickDilemma(i) {
+      const st = getState(currentLevel);
+      st.dilChoices[st.dilIdx] = i;
+      updateDilemmaStage();
+    }
+
+    function stepDilemma(dir) {
+      const t = LEVELS[currentLevel].tribunale;
+      const st = getState(currentLevel);
+      st.dilIdx = Math.max(0, Math.min(t.dilemmas.length - 1, st.dilIdx + dir));
+      updateDilemmaStage();
+    }
+
+    // =========================================================================
+    // TAB 6: CARTE & 2027 (9 CARDS PER LEVEL)
+    // =========================================================================
+    function mountCarteTab(box) {
+      const c = LEVELS[currentLevel].carte;
+      const st = getState(currentLevel);
+      const kidsVictory = currentLevel === 'kids' ? `
+        <div class="victory-banner">
+          <div style="flex:1; min-width:220px;">
+            <div style="font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:#fef08a;">È festa!</div>
+            <div style="font:800 22px/1.2 Georgia,serif; margin-top:4px;">Il Grinch è qui!</div>
+            <p style="margin:6px 0 0; font-size:14.5px; color:#f7fee7;">Ora il Grinch parla con te. Che cosa dice?</p>
+          </div>
+        </div>
+      ` : '';
+      box.innerHTML = `
+        <div class="surface">
+          ${kidsVictory}
+          <div class="sec-head">
+            <div>
+              <h2 class="sec-title">${c.title}</h2>
+              <p class="sec-sub">${c.sub}</p>
+            </div>
+          </div>
+
+          <div class="res-banner">
+            <div style="flex:1; min-width:220px;">
+              <div style="font-size:11.5px; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:#fde68a;">${currentLevel==='kids'?"Il mio 2027":"Proposito per il 2027"}</div>
+              <p id="res-text" style="margin:6px 0 0; font-size:17px; font-style:italic; font-weight:500;">${st.resText}</p>
+            </div>
+            <button class="btn gold" onclick="spinResolution()">${currentLevel==='kids'?"Una sorpresa!":"Pesca un proposito"}</button>
+          </div>
+
+          <div id="conv-grid" class="cards-grid"></div>
+        </div>
+      `;
+      updateConvGrid();
+    }
+
+    function updateConvGrid() {
+      const list = LEVELS[currentLevel].carte.cards;
+      const st = getState(currentLevel);
+      const grid = document.getElementById('conv-grid');
+      if (!grid) return;
+
+      grid.innerHTML = list.map((c, idx) => {
+        const open = st.openedCards.has(idx);
+        const num = idx < 9 ? '0' + (idx + 1) : (idx + 1);
+        return `
+          <div role="button" tabindex="0" class="conv-card ${open ? 'open' : ''}" onclick="toggleConvCard(${idx})">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-size:12px; font-weight:800; color:var(--muted); letter-spacing:0.06em;">CARTA ${num}</span>
+              ${open ? '<span style="font-size:12px; font-weight:700; color:var(--pine);">Aperta</span>' : ''}
+            </div>
+            ${open ? `
+              <div style="font-weight:700; font-size:15.5px; color:var(--ink); line-height:1.4;">${c.q}</div>
+              <div style="font-size:13px; font-style:italic; color:var(--muted); border-top:1px solid rgba(23,18,15,0.1); padding-top:8px;">${c.hint}</div>
+            ` : `
+              <div style="margin:auto 0; text-align:center; font:700 18px Georgia,serif; color:var(--pine);">${currentLevel==='kids'?"Apriamo?":"Clicca per aprire"}</div>
+            `}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function toggleConvCard(idx) {
+      const st = getState(currentLevel);
+      if (st.openedCards.has(idx)) st.openedCards.delete(idx);
+      else st.openedCards.add(idx);
+      updateConvGrid();
+    }
+
+    function spinResolution() {
+      const list = LEVELS[currentLevel].carte.resolutions;
+      const st = getState(currentLevel);
+      st.resText = list[Math.floor(Math.random() * list.length)];
+      const el = document.getElementById('res-text');
+      if (el) el.textContent = st.resText;
+    }
+  
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){closeVocabModal();closeGrinchModal()}
+ if((e.key==='Enter'||e.key===' ')&&e.target.matches('[role="button"][tabindex="0"]')){e.preventDefault();e.target.click()}
+});
+</script>
+</body>
+</html>
